@@ -1,0 +1,53 @@
+{ "frames": [
+   {
+    "filename": "ui_bar 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 64, "h": 7 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 64, "h": 7 },
+    "sourceSize": { "w": 64, "h": 7 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_bar 1.aseprite",
+    "frame": { "x": 0, "y": 7, "w": 64, "h": 7 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 64, "h": 7 },
+    "sourceSize": { "w": 64, "h": 7 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_bar 2.aseprite",
+    "frame": { "x": 0, "y": 14, "w": 64, "h": 7 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 64, "h": 7 },
+    "sourceSize": { "w": 64, "h": 7 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_bar 3.aseprite",
+    "frame": { "x": 0, "y": 21, "w": 64, "h": 7 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 64, "h": 7 },
+    "sourceSize": { "w": 64, "h": 7 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_bar_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 64, "h": 28 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "frame", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "hp", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "mp", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "xp", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{ "frames": [
+   {
+    "filename": "ui_statbar 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_statbar 1.aseprite",
+    "frame": { "x": 0, "y": 3, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_statbar 2.aseprite",
+    "frame": { "x": 0, "y": 6, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_statbar 3.aseprite",
+    "frame": { "x": 0, "y": 9, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_statbar 4.aseprite",
+    "frame": { "x": 0, "y": 12, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_statbar 5.aseprite",
+    "frame": { "x": 0, "y": 15, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_statbar 6.aseprite",
+    "frame": { "x": 0, "y": 18, "w": 40, "h": 3 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 40, "h": 3 },
+    "sourceSize": { "w": 40, "h": 3 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_statbar_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 40, "h": 21 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "atk", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "crt", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "def", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "luk", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "mag", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "spd", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "track", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

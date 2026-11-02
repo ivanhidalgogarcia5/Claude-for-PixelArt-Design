@@ -1,0 +1,7 @@
+A=9a764c
+B=c8a874
+C=e2cb9c
+D=2e1d15
+E=a06b3e
+F=7e4c32
+G=5c3328

@@ -1,0 +1,9 @@
+T=d9a86f
+R=d19e66
+L=cc9661
+M=b37f50
+G=a16c44
+H=8a5b39
+k=d8a46d
+l=c08b5a
+c=c49058

@@ -1,0 +1,10 @@
+---- 100
+.AAA.AAA.
+ABBCACCCA
+ABDCCCCEA
+ABCCCCCEA
+.ACCCCEA.
+..ACCEA..
+...AEA...
+....A....
+.........

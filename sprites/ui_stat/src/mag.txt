@@ -1,0 +1,10 @@
+---- 100
+....A....
+...AQA...
+.AAAQAAA.
+AQQQQRRRA
+.AQDRRSA.
+..AQRSA..
+.AQRARSA.
+.AQA.ASA.
+..A...A..

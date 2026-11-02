@@ -1,0 +1,14 @@
+A=9a764c
+B=c8a874
+C=e0524f
+D=a42c35
+E=6b8ee6
+F=3a52a8
+G=b678d8
+H=7a3f9e
+I=eebd3c
+J=b97a1c
+K=5a9e52
+L=2f6b45
+M=e8843a
+N=b4521e

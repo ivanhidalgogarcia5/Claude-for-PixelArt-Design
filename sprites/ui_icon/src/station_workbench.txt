@@ -1,0 +1,17 @@
+---- 100
+................
+...AAA..........
+..AWVVA.........
+..AWVVAAAAAAA...
+..AWVVTTTTTTTA..
+..AWVVUUUUUUUA..
+.AAAAAAAAAAAAAA.
+AGGGGGGGGGGGGGGA
+ATTTTTTTTTTTTTTA
+AbbbbbbbbbbbbbbA
+.AUbAAAAAAAAUbA.
+.AUbAAAAAAAAUbA.
+.AUbbbbbbbbbUbA.
+.AUbAAAAAAAAUbA.
+.AUbA......AUbA.
+..AA........AA..

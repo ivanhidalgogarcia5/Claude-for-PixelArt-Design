@@ -1,0 +1,10 @@
+---- 100
+....AAA..
+...ATTNA.
+..ATTNA..
+.ATTNAAA.
+ATTDNNNUA
+.AAANNUA.
+..ANNUA..
+.ANUAA...
+..AA.....

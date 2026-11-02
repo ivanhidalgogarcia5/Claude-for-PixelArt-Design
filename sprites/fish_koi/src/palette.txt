@@ -1,0 +1,14 @@
+A=ffffff
+B=f2eee6
+C=d2cac4
+D=a49ca6
+P=ffa040
+p=d8602a
+Q=e8402e
+q=a82a2e
+Y=fbf8f2
+y=d8d0ca
+F=fff0e6
+f=dcc4c0
+K=1a1418
+O=3a2a32

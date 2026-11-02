@@ -1,0 +1,59 @@
+{ "frames": [
+   {
+    "filename": "desert_palms 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 35, "h": 55 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 35, "h": 55 },
+    "sourceSize": { "w": 35, "h": 55 },
+    "duration": 1000
+   },
+   {
+    "filename": "desert_palms 1.aseprite",
+    "frame": { "x": 35, "y": 0, "w": 35, "h": 55 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 35, "h": 55 },
+    "sourceSize": { "w": 35, "h": 55 },
+    "duration": 1000
+   },
+   {
+    "filename": "desert_palms 2.aseprite",
+    "frame": { "x": 70, "y": 0, "w": 35, "h": 55 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 35, "h": 55 },
+    "sourceSize": { "w": 35, "h": 55 },
+    "duration": 1000
+   },
+   {
+    "filename": "desert_palms 3.aseprite",
+    "frame": { "x": 105, "y": 0, "w": 35, "h": 55 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 35, "h": 55 },
+    "sourceSize": { "w": 35, "h": 55 },
+    "duration": 1000
+   },
+   {
+    "filename": "desert_palms 4.aseprite",
+    "frame": { "x": 140, "y": 0, "w": 35, "h": 55 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 35, "h": 55 },
+    "sourceSize": { "w": 35, "h": 55 },
+    "duration": 1000
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "desert_palms_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 175, "h": 55 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "palm", "from": 0, "to": 4, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

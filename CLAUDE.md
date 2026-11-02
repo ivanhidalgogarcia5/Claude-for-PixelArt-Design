@@ -9,12 +9,15 @@ few strong frames, integer scaling only.
 
 ```
 sprites/<name>/
-  src/palette.txt        K=rrggbb per line, shared by every animation of the sprite
-  src/<anim>_<dir>.txt   "---- <ms>" before each frame, then one row per line, "." = transparent
+  src/palette.txt        K=rrggbb (or rrggbbaa) per line, shared by every animation of the sprite
+  src/<anim>_<dir>.txt   "---- <ms>" before each frame, then one row per line, "." = transparent;
+                         optional "== <layer>" + rows after a frame = extra layer above "main" (e.g. a weapon)
   generate.js            optional: writes src/*.txt from poses (see sprites/slime)
   <name>.aseprite        built, one tag per src file
-  export/                built: <name>_sheet.png+json (one row per tag), frames/*.png, *_x8.gif
-tools/build.ps1          .\tools\build.ps1 [-Sprite <name>]  rebuilds .aseprite + export from src
+  export/                built: <name>_sheet.png+json (one row per tag), frames/*.png, *_x8.gif;
+                         with extra layers also <name>_sheet_<layer>.png per layer (same layout)
+tools/build.ps1          .\tools\build.ps1 [-Sprite <name>] [-GifScale <n>]  rebuilds .aseprite + export from src (use -GifScale 2 on huge sprites)
+tools/pixgen.js          helpers for generate.js: char canvas, lines, ellipses, auto-outline, writes src/*.txt
 ```
 
 ## Rules

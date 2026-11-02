@@ -1,0 +1,15 @@
+A=e8cb85
+B=f4dd9c
+C=956c40
+D=e6c27c
+E=cea566
+F=805b35
+G=a16c44
+H=8a5b39
+I=cc9661
+J=b37f50
+K=d8a46d
+L=c08b5a
+r=e6ca84
+w=fdedbc
+p=b88f5e

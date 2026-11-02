@@ -1,0 +1,9 @@
+A=4a2e22
+B=664632
+C=7b5a45
+D=94714f
+E=b08c66
+F=c8a874
+G=e2cb9c
+H=ead6aa
+I=fbf3dc

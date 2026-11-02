@@ -1,0 +1,13 @@
+A=f0f4ee
+B=bccab4
+C=869884
+D=52625a
+P=f4a4aa
+p=c4707c
+Q=3a3c3a
+Y=f8f4ec
+y=d2cec4
+F=b6b49a
+f=86826e
+K=16181c
+O=262a32

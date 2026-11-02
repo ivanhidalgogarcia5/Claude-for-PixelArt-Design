@@ -1,0 +1,17 @@
+---- 100
+................
+..lllll..lllll..
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+..lllll..lllll..
+..lllll..lllll..
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+.lXXXXXllXXXXXl.
+..lllll..lllll..
+................

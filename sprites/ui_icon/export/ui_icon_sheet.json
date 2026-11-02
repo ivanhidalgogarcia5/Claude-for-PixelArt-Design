@@ -1,0 +1,313 @@
+{ "frames": [
+   {
+    "filename": "ui_icon 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 1.aseprite",
+    "frame": { "x": 0, "y": 16, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 2.aseprite",
+    "frame": { "x": 0, "y": 32, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 3.aseprite",
+    "frame": { "x": 0, "y": 48, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 4.aseprite",
+    "frame": { "x": 0, "y": 64, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 5.aseprite",
+    "frame": { "x": 0, "y": 80, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 6.aseprite",
+    "frame": { "x": 0, "y": 96, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 7.aseprite",
+    "frame": { "x": 0, "y": 112, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 8.aseprite",
+    "frame": { "x": 0, "y": 128, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 9.aseprite",
+    "frame": { "x": 0, "y": 144, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 10.aseprite",
+    "frame": { "x": 0, "y": 160, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 11.aseprite",
+    "frame": { "x": 0, "y": 176, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 12.aseprite",
+    "frame": { "x": 0, "y": 192, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 13.aseprite",
+    "frame": { "x": 0, "y": 208, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 14.aseprite",
+    "frame": { "x": 0, "y": 224, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 15.aseprite",
+    "frame": { "x": 0, "y": 240, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 16.aseprite",
+    "frame": { "x": 0, "y": 256, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 17.aseprite",
+    "frame": { "x": 0, "y": 272, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 18.aseprite",
+    "frame": { "x": 0, "y": 288, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 19.aseprite",
+    "frame": { "x": 0, "y": 304, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 20.aseprite",
+    "frame": { "x": 0, "y": 320, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 21.aseprite",
+    "frame": { "x": 0, "y": 336, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 22.aseprite",
+    "frame": { "x": 0, "y": 352, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 23.aseprite",
+    "frame": { "x": 0, "y": 368, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 24.aseprite",
+    "frame": { "x": 0, "y": 384, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 25.aseprite",
+    "frame": { "x": 0, "y": 400, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 26.aseprite",
+    "frame": { "x": 0, "y": 416, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 27.aseprite",
+    "frame": { "x": 0, "y": 432, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 28.aseprite",
+    "frame": { "x": 0, "y": 448, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_icon 29.aseprite",
+    "frame": { "x": 0, "y": 464, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_icon_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 16, "h": 480 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "armor", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "boots", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "cat_all", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "cat_consumable", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "cat_equipment", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "cat_key", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "cat_material", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "coins", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "flask", "from": 8, "to": 8, "direction": "forward", "color": "#000000ff" },
+   { "name": "gem", "from": 9, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "helmet", "from": 10, "to": 10, "direction": "forward", "color": "#000000ff" },
+   { "name": "herb_blue", "from": 11, "to": 11, "direction": "forward", "color": "#000000ff" },
+   { "name": "herb_dried", "from": 12, "to": 12, "direction": "forward", "color": "#000000ff" },
+   { "name": "herb_green", "from": 13, "to": 13, "direction": "forward", "color": "#000000ff" },
+   { "name": "herb_red", "from": 14, "to": 14, "direction": "forward", "color": "#000000ff" },
+   { "name": "herb_yellow", "from": 15, "to": 15, "direction": "forward", "color": "#000000ff" },
+   { "name": "key", "from": 16, "to": 16, "direction": "forward", "color": "#000000ff" },
+   { "name": "potion_blue", "from": 17, "to": 17, "direction": "forward", "color": "#000000ff" },
+   { "name": "potion_red", "from": 18, "to": 18, "direction": "forward", "color": "#000000ff" },
+   { "name": "ring", "from": 19, "to": 19, "direction": "forward", "color": "#000000ff" },
+   { "name": "salve", "from": 20, "to": 20, "direction": "forward", "color": "#000000ff" },
+   { "name": "seeds", "from": 21, "to": 21, "direction": "forward", "color": "#000000ff" },
+   { "name": "shield", "from": 22, "to": 22, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_cauldron", "from": 23, "to": 23, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_furnace", "from": 24, "to": 24, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_garden", "from": 25, "to": 25, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_merchant", "from": 26, "to": 26, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_sickle", "from": 27, "to": 27, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_workbench", "from": 28, "to": 28, "direction": "forward", "color": "#000000ff" },
+   { "name": "sword", "from": 29, "to": 29, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

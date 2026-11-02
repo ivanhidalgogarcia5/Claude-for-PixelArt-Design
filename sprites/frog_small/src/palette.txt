@@ -1,0 +1,9 @@
+A=9ad45c
+B=54a847
+C=3a8a48
+D=25603e
+Y=f2ee80
+y=cfc45a
+O=173a2e
+W=ffffff
+x=00000048

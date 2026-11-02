@@ -1,0 +1,10 @@
+A=d49a7a
+B=84504a
+C=5a3240
+D=3c1e2e
+S=f08a3c
+s=b0482a
+L=9a6252
+l=6a3a40
+O=1e0e18
+W=fff2dc

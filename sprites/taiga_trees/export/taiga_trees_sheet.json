@@ -1,0 +1,63 @@
+{ "frames": [
+   {
+    "filename": "taiga_trees 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 32, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 48 },
+    "sourceSize": { "w": 32, "h": 48 },
+    "duration": 1000
+   },
+   {
+    "filename": "taiga_trees 1.aseprite",
+    "frame": { "x": 0, "y": 48, "w": 32, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 48 },
+    "sourceSize": { "w": 32, "h": 48 },
+    "duration": 1000
+   },
+   {
+    "filename": "taiga_trees 2.aseprite",
+    "frame": { "x": 0, "y": 96, "w": 32, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 48 },
+    "sourceSize": { "w": 32, "h": 48 },
+    "duration": 1000
+   },
+   {
+    "filename": "taiga_trees 3.aseprite",
+    "frame": { "x": 0, "y": 144, "w": 32, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 48 },
+    "sourceSize": { "w": 32, "h": 48 },
+    "duration": 1000
+   },
+   {
+    "filename": "taiga_trees 4.aseprite",
+    "frame": { "x": 0, "y": 192, "w": 32, "h": 48 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 48 },
+    "sourceSize": { "w": 32, "h": 48 },
+    "duration": 1000
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "taiga_trees_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 32, "h": 240 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "birch", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "larch", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "pine", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "spruce_a", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "spruce_b", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

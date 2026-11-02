@@ -1,0 +1,10 @@
+---- 100
+....A....
+...AFA...
+..AFFGA..
+..AFGGA..
+.AFDGGGA.
+.AFGGGHA.
+.AGGGHHA.
+..AHHHA..
+...AAA...

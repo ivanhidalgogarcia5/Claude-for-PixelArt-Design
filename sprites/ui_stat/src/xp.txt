@@ -1,0 +1,10 @@
+---- 100
+....A....
+...AIA...
+..AIIJA..
+.AIIJJJA.
+AIIIJJJKA
+.AAIJKAA.
+..AIJKA..
+..AJKKA..
+...AAA...

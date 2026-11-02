@@ -1,0 +1,10 @@
+T=7a686b
+R=726164
+L=6b5a5e
+M=5a4a50
+G=6b5a5e
+H=5a4a50
+i=d8ecfa
+j=a6c8e6
+m=857579
+n=4a3c42

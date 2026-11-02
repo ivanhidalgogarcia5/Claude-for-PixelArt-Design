@@ -1,0 +1,123 @@
+{ "frames": [
+   {
+    "filename": "ui_slot 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 1.aseprite",
+    "frame": { "x": 0, "y": 22, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 2.aseprite",
+    "frame": { "x": 0, "y": 44, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 3.aseprite",
+    "frame": { "x": 0, "y": 66, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 4.aseprite",
+    "frame": { "x": 0, "y": 88, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 5.aseprite",
+    "frame": { "x": 0, "y": 110, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 6.aseprite",
+    "frame": { "x": 0, "y": 132, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 7.aseprite",
+    "frame": { "x": 0, "y": 154, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 8.aseprite",
+    "frame": { "x": 0, "y": 176, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 9.aseprite",
+    "frame": { "x": 0, "y": 198, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_slot 10.aseprite",
+    "frame": { "x": 0, "y": 220, "w": 22, "h": 22 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 22, "h": 22 },
+    "sourceSize": { "w": 22, "h": 22 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_slot_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 22, "h": 242 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "equip_accessory", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "equip_body", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "equip_feet", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "equip_head", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "equip_offhand", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "equip_weapon", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "faded", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "locked", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "normal", "from": 8, "to": 8, "direction": "forward", "color": "#000000ff" },
+   { "name": "selected", "from": 9, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "unavailable", "from": 10, "to": 10, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

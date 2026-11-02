@@ -1,0 +1,133 @@
+{ "frames": [
+   {
+    "filename": "ui_tab 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 1.aseprite",
+    "frame": { "x": 0, "y": 15, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 2.aseprite",
+    "frame": { "x": 0, "y": 30, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 3.aseprite",
+    "frame": { "x": 0, "y": 45, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 4.aseprite",
+    "frame": { "x": 0, "y": 60, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 5.aseprite",
+    "frame": { "x": 0, "y": 75, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 6.aseprite",
+    "frame": { "x": 0, "y": 90, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 7.aseprite",
+    "frame": { "x": 0, "y": 105, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 8.aseprite",
+    "frame": { "x": 0, "y": 120, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 9.aseprite",
+    "frame": { "x": 0, "y": 135, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 10.aseprite",
+    "frame": { "x": 0, "y": 150, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_tab 11.aseprite",
+    "frame": { "x": 0, "y": 165, "w": 58, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 15 },
+    "sourceSize": { "w": 58, "h": 15 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_tab_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 58, "h": 180 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "blue", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "blue_selected", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "gold", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "gold_selected", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "green", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "green_selected", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "purple", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "purple_selected", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "red", "from": 8, "to": 8, "direction": "forward", "color": "#000000ff" },
+   { "name": "red_selected", "from": 9, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "teal", "from": 10, "to": 10, "direction": "forward", "color": "#000000ff" },
+   { "name": "teal_selected", "from": 11, "to": 11, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

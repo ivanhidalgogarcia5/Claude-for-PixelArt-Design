@@ -1,0 +1,33 @@
+{ "frames": [
+   {
+    "filename": "ui_category 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 30, "h": 24 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 24 },
+    "sourceSize": { "w": 30, "h": 24 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_category 1.aseprite",
+    "frame": { "x": 0, "y": 24, "w": 30, "h": 24 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 30, "h": 24 },
+    "sourceSize": { "w": 30, "h": 24 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_category_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 30, "h": 48 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "normal", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "selected", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

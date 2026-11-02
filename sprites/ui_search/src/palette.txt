@@ -1,0 +1,5 @@
+A=9a764c
+B=c8a874
+C=fbf3dc
+D=8a6a48
+E=ead6aa

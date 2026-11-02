@@ -1,0 +1,9 @@
+A=c4e86a
+B=7cc048
+C=3f8c3e
+D=275a3c
+E=f6e88a
+e=d4b450
+O=1c2418
+W=ffffff
+x=00000048

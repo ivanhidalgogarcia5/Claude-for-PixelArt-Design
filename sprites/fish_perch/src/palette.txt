@@ -1,0 +1,12 @@
+A=eef09a
+B=c4cc5a
+C=869e3c
+D=4c6a3c
+P=62783a
+p=3e5432
+Y=f2eed0
+y=c8c69e
+F=f2904c
+f=c0563a
+K=161a1a
+O=22302a

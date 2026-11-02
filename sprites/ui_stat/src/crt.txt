@@ -1,0 +1,10 @@
+---- 100
+....A....
+.A.AVA.A.
+AVAAVAAWA
+.AVVVWWA.
+AVVVDWWWA
+.AVWWWXA.
+AWAAWAAXA
+.A.AXA.A.
+....A....
