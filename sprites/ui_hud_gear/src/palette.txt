@@ -1,0 +1,12 @@
+A=9a764c
+B=c8a874
+C=2e1d15
+D=dfe4ec
+E=a3aabb
+F=6d7488
+G=f7b86a
+H=e8843a
+I=b4521e
+J=f79a8a
+K=e0524f
+L=a42c35

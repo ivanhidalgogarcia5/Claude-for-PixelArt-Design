@@ -1,0 +1,10 @@
+---- 100
+...CCC...
+..CDEEC..
+.CDDEEFC.
+.CDEEEFC.
+.CCCCCCC.
+.CECECFC.
+.CEEEEFC.
+..CEEFC..
+...CCC...

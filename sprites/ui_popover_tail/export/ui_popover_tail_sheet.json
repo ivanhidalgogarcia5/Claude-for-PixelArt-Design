@@ -1,0 +1,33 @@
+{ "frames": [
+   {
+    "filename": "ui_popover_tail 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 9, "h": 5 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 5 },
+    "sourceSize": { "w": 9, "h": 5 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_popover_tail 1.aseprite",
+    "frame": { "x": 0, "y": 5, "w": 9, "h": 5 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 5 },
+    "sourceSize": { "w": 9, "h": 5 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_popover_tail_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 9, "h": 10 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "down", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "up", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

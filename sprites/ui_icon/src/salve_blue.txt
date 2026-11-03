@@ -1,0 +1,17 @@
+---- 100
+......AAAA......
+.....ATTTUA.....
+..AAAATTTTAAAA..
+.ATTTTTTTTTTTTA.
+.AUUUUUUUUUUUUA.
+.AbbbbbbbbbbbbA.
+..AAFFFFFFFFAA..
+..AXXaaaaaaGGA..
+..AXXaaaaaaGGA..
+..ARRRPPPPPPPA..
+..ARRRPPPPPPPA..
+..AXXaaaaaaGGA..
+..AXXaaaaaaGGA..
+..AXXaaaaaaGGA..
+...AXaaaaaaGA...
+....AAAAAAAA....

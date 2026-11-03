@@ -1,0 +1,53 @@
+{ "frames": [
+   {
+    "filename": "ui_hud_dial 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 21, "h": 21 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 21, "h": 21 },
+    "sourceSize": { "w": 21, "h": 21 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_dial 1.aseprite",
+    "frame": { "x": 0, "y": 21, "w": 21, "h": 21 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 21, "h": 21 },
+    "sourceSize": { "w": 21, "h": 21 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_dial 2.aseprite",
+    "frame": { "x": 0, "y": 42, "w": 21, "h": 21 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 21, "h": 21 },
+    "sourceSize": { "w": 21, "h": 21 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_dial 3.aseprite",
+    "frame": { "x": 0, "y": 63, "w": 21, "h": 21 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 21, "h": 21 },
+    "sourceSize": { "w": 21, "h": 21 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_hud_dial_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 21, "h": 84 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "dawn", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "day", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "dusk", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "night", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

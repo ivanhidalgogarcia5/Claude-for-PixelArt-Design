@@ -1,0 +1,6 @@
+A=2e1d15
+B=e0524f
+C=a42c35
+D=fbe08a
+E=dfe4ec
+F=6d7488

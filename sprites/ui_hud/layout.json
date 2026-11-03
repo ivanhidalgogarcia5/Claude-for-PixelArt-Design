@@ -1,0 +1,236 @@
+{
+  "screen": {
+    "w": 640,
+    "h": 360
+  },
+  "hotbar_reference": {
+    "x": 222,
+    "y": 329,
+    "w": 196,
+    "h": 26
+  },
+  "note": "x,y of each module are on the screen; every rect inside a module is relative to that module",
+  "modules": {
+    "ui_hud_unit": {
+      "x": 5,
+      "y": 5,
+      "w": 200,
+      "h": 67,
+      "name": {
+        "x": 0,
+        "y": 56,
+        "h": 11,
+        "text_x": 6,
+        "text_y": 59,
+        "pad": 6,
+        "nine_slice_caps": 4
+      },
+      "fills": {
+        "health": {
+          "x": 70,
+          "y": 12,
+          "w": 94,
+          "h": 5,
+          "dir": "right"
+        },
+        "hunger": {
+          "x": 70,
+          "y": 26,
+          "w": 94,
+          "h": 5,
+          "dir": "right"
+        },
+        "mana": {
+          "x": 70,
+          "y": 40,
+          "w": 60,
+          "h": 5,
+          "dir": "right"
+        }
+      },
+      "portrait": {
+        "cx": 28,
+        "cy": 28,
+        "r": 21
+      },
+      "text": {
+        "health": {
+          "xr": 193,
+          "y": 12
+        },
+        "hunger": {
+          "xr": 193,
+          "y": 26
+        },
+        "mana": {
+          "xr": 151,
+          "y": 40
+        }
+      }
+    },
+    "ui_hud_compass": {
+      "x": 211,
+      "y": 5,
+      "w": 217,
+      "h": 29,
+      "needle": {
+        "x": 98,
+        "y": 4,
+        "w": 21,
+        "h": 21
+      },
+      "markers": {
+        "x": 3,
+        "y": 10,
+        "w": 211,
+        "h": 9,
+        "center_x": 108
+      }
+    },
+    "ui_hud_map": {
+      "x": 491,
+      "y": 2,
+      "w": 144,
+      "h": 105,
+      "map": {
+        "x": 8,
+        "y": 11,
+        "w": 128,
+        "h": 72
+      },
+      "dial": {
+        "x": 62,
+        "y": 80,
+        "w": 21,
+        "h": 21
+      },
+      "thermometer": {
+        "x": 16,
+        "y": 89,
+        "w": 1,
+        "h": 5,
+        "dir": "up"
+      },
+      "text": {
+        "gold": {
+          "xr": 129,
+          "y": 90
+        }
+      }
+    },
+    "ui_hud_quests": {
+      "x": 510,
+      "y": 108,
+      "w": 124,
+      "h": 96,
+      "main": {
+        "title": {
+          "x": 5,
+          "y": 0,
+          "w": 102,
+          "h": 9
+        },
+        "note": {
+          "x": 1,
+          "y": 12,
+          "w": 106,
+          "h": 38
+        },
+        "marker": {
+          "x": 111,
+          "y": 0,
+          "w": 9,
+          "h": 9
+        }
+      },
+      "side": {
+        "title": {
+          "x": 5,
+          "y": 58,
+          "w": 102,
+          "h": 9
+        },
+        "note": {
+          "x": 5,
+          "y": 70,
+          "w": 102,
+          "h": 25
+        },
+        "marker": {
+          "x": 111,
+          "y": 58,
+          "w": 9,
+          "h": 9
+        },
+        "objective_marker": {
+          "x": 111,
+          "y": 72,
+          "w": 9,
+          "h": 9
+        }
+      },
+      "nine_slice_caps": {
+        "title": 4,
+        "note": 4
+      }
+    },
+    "ui_hud_status": {
+      "x": 222,
+      "y": 303,
+      "w": 196,
+      "h": 29,
+      "fills": {
+        "stamina": {
+          "x": 3,
+          "y": 12,
+          "w": 78,
+          "h": 5,
+          "dir": "right"
+        },
+        "experience": {
+          "x": 87,
+          "y": 4,
+          "w": 22,
+          "h": 21,
+          "dir": "up"
+        }
+      },
+      "gear": {
+        "helmet": {
+          "x": 119,
+          "y": 10,
+          "w": 9,
+          "h": 9
+        },
+        "armor": {
+          "x": 134,
+          "y": 10,
+          "w": 9,
+          "h": 9
+        },
+        "boots": {
+          "x": 149,
+          "y": 10,
+          "w": 9,
+          "h": 9
+        },
+        "shield": {
+          "x": 164,
+          "y": 10,
+          "w": 9,
+          "h": 9
+        }
+      },
+      "text": {
+        "level": {
+          "cx": 98,
+          "y": 12
+        },
+        "defense": {
+          "cx": 187,
+          "y": 10
+        }
+      }
+    }
+  }
+}

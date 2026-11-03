@@ -1,0 +1,250 @@
+{ "frames": [
+   {
+    "filename": "ui_hud_map 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_map 1.aseprite",
+    "frame": { "x": 0, "y": 105, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_map 2.aseprite",
+    "frame": { "x": 0, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 3.aseprite",
+    "frame": { "x": 144, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 4.aseprite",
+    "frame": { "x": 288, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 5.aseprite",
+    "frame": { "x": 432, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 6.aseprite",
+    "frame": { "x": 576, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 7.aseprite",
+    "frame": { "x": 720, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 8.aseprite",
+    "frame": { "x": 864, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 9.aseprite",
+    "frame": { "x": 1008, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 10.aseprite",
+    "frame": { "x": 1152, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 11.aseprite",
+    "frame": { "x": 1296, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 12.aseprite",
+    "frame": { "x": 1440, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 13.aseprite",
+    "frame": { "x": 1584, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 14.aseprite",
+    "frame": { "x": 1728, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 15.aseprite",
+    "frame": { "x": 1872, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 16.aseprite",
+    "frame": { "x": 2016, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 17.aseprite",
+    "frame": { "x": 2160, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 18.aseprite",
+    "frame": { "x": 2304, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 19.aseprite",
+    "frame": { "x": 2448, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 20.aseprite",
+    "frame": { "x": 2592, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 21.aseprite",
+    "frame": { "x": 2736, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 22.aseprite",
+    "frame": { "x": 2880, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 23.aseprite",
+    "frame": { "x": 3024, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 24.aseprite",
+    "frame": { "x": 3168, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   },
+   {
+    "filename": "ui_hud_map 25.aseprite",
+    "frame": { "x": 3312, "y": 210, "w": 144, "h": 105 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 144, "h": 105 },
+    "sourceSize": { "w": 144, "h": 105 },
+    "duration": 80
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_hud_map_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 3456, "h": 315 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_anim", "from": 2, "to": 25, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

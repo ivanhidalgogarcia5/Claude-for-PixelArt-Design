@@ -1,0 +1,33 @@
+{ "frames": [
+   {
+    "filename": "ui_hud_quests 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 124, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 124, "h": 96 },
+    "sourceSize": { "w": 124, "h": 96 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_quests 1.aseprite",
+    "frame": { "x": 0, "y": 96, "w": 124, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 124, "h": 96 },
+    "sourceSize": { "w": 124, "h": 96 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_hud_quests_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 124, "h": 192 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+---- 100
+...AAA...
+..ABBBA..
+.ABBBBBA.
+.ABBBBBA.
+.AAAAAAA.
+.ABABABA.
+.ABBBBBA.
+..ABBBA..
+...AAA...

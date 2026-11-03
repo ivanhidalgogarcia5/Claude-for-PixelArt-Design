@@ -52,6 +52,78 @@
     "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
     "sourceSize": { "w": 480, "h": 270 },
     "duration": 300
+   },
+   {
+    "filename": "ui_inventory 6.aseprite",
+    "frame": { "x": 0, "y": 810, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 7.aseprite",
+    "frame": { "x": 480, "y": 810, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 8.aseprite",
+    "frame": { "x": 0, "y": 1080, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 9.aseprite",
+    "frame": { "x": 480, "y": 1080, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 10.aseprite",
+    "frame": { "x": 0, "y": 1350, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 11.aseprite",
+    "frame": { "x": 480, "y": 1350, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 12.aseprite",
+    "frame": { "x": 0, "y": 1620, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_inventory 13.aseprite",
+    "frame": { "x": 480, "y": 1620, "w": 480, "h": 270 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 480, "h": 270 },
+    "sourceSize": { "w": 480, "h": 270 },
+    "duration": 300
    }
  ],
  "meta": {
@@ -59,12 +131,16 @@
   "version": "1.x-dev",
   "image": "ui_inventory_sheet.png",
   "format": "RGBA8888",
-  "size": { "w": 960, "h": 810 },
+  "size": { "w": 960, "h": 1890 },
   "scale": "1",
   "frameTags": [
-   { "name": "info", "from": 0, "to": 1, "direction": "forward", "color": "#000000ff" },
-   { "name": "obtain", "from": 2, "to": 3, "direction": "forward", "color": "#000000ff" },
-   { "name": "uses", "from": 4, "to": 5, "direction": "forward", "color": "#000000ff" }
+   { "name": "craft", "from": 0, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "craft_amount", "from": 2, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "craft_recipe", "from": 4, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "craft_search", "from": 6, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "info", "from": 8, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "obtain", "from": 10, "to": 11, "direction": "forward", "color": "#000000ff" },
+   { "name": "uses", "from": 12, "to": 13, "direction": "forward", "color": "#000000ff" }
   ]
  }
 }

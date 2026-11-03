@@ -1,0 +1,173 @@
+{ "frames": [
+   {
+    "filename": "ui_hud_gear 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 1.aseprite",
+    "frame": { "x": 0, "y": 9, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 2.aseprite",
+    "frame": { "x": 0, "y": 18, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 3.aseprite",
+    "frame": { "x": 0, "y": 27, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 4.aseprite",
+    "frame": { "x": 0, "y": 36, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 5.aseprite",
+    "frame": { "x": 0, "y": 45, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 6.aseprite",
+    "frame": { "x": 0, "y": 54, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 7.aseprite",
+    "frame": { "x": 0, "y": 63, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 8.aseprite",
+    "frame": { "x": 0, "y": 72, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 9.aseprite",
+    "frame": { "x": 0, "y": 81, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 10.aseprite",
+    "frame": { "x": 0, "y": 90, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 11.aseprite",
+    "frame": { "x": 0, "y": 99, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 12.aseprite",
+    "frame": { "x": 0, "y": 108, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 13.aseprite",
+    "frame": { "x": 0, "y": 117, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 14.aseprite",
+    "frame": { "x": 0, "y": 126, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_hud_gear 15.aseprite",
+    "frame": { "x": 0, "y": 135, "w": 9, "h": 9 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 9, "h": 9 },
+    "sourceSize": { "w": 9, "h": 9 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_hud_gear_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 9, "h": 144 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "armor_broken", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "armor_empty", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "armor_ok", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "armor_worn", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "boots_broken", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "boots_empty", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "boots_ok", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "boots_worn", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "helmet_broken", "from": 8, "to": 8, "direction": "forward", "color": "#000000ff" },
+   { "name": "helmet_empty", "from": 9, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "helmet_ok", "from": 10, "to": 10, "direction": "forward", "color": "#000000ff" },
+   { "name": "helmet_worn", "from": 11, "to": 11, "direction": "forward", "color": "#000000ff" },
+   { "name": "shield_broken", "from": 12, "to": 12, "direction": "forward", "color": "#000000ff" },
+   { "name": "shield_empty", "from": 13, "to": 13, "direction": "forward", "color": "#000000ff" },
+   { "name": "shield_ok", "from": 14, "to": 14, "direction": "forward", "color": "#000000ff" },
+   { "name": "shield_worn", "from": 15, "to": 15, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

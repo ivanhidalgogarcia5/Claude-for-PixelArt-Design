@@ -387,11 +387,11 @@ function coins() {
   return im;
 }
 
-function salve() { // clay jar of green ointment with a wooden lid
+function salve([band, lit] = [C.g2, C.g3]) { // clay jar of ointment (a coloured band) with a wooden lid
   const im = new Img(16, 16);
   for (let y = 7; y <= 14; y++) for (let x = 3; x <= 12; x++) {
     if (y === 14 && (x === 3 || x === 12)) continue;
-    im.set(x, y, y >= 9 && y <= 10 ? (x < 6 ? C.g3 : C.g2) : x < 5 ? C.pg0 : x > 10 ? C.pg3 : C.pg1);
+    im.set(x, y, y >= 9 && y <= 10 ? (x < 6 ? lit : band) : x < 5 ? C.pg0 : x > 10 ? C.pg3 : C.pg1);
   }
   im.hline(4, 11, 6, C.pg2); im.rect(2, 3, 12, 3, C.w1); im.hline(2, 13, 3, C.w2); im.hline(2, 13, 5, C.w0); im.rect(6, 1, 4, 2, C.w2); im.set(9, 1, C.w1);
   im.outline(C.ol);
@@ -498,7 +498,7 @@ const ICONS = {
   potion_red: potion(R.red), potion_blue: potion(R.blue),
   sword: sword(), shield: shield(), helmet: helmet(), armor: armor(), boots: boots(), ring: ring(),
   key: key(), gem: gem(), coins: coins(),
-  flask: potion([]), herb_dried: herb([C.w0, C.w1, C.w2, C.y1]), salve: salve(), seeds: seeds(),
+  flask: potion([]), herb_dried: herb([C.w0, C.w1, C.w2, C.y1]), salve: salve(), salve_blue: salve([C.b2, C.b3]), seeds: seeds(),
   station_sickle: sickle(), station_garden: sprout(), station_merchant: sack(),
   station_cauldron: cauldron(), station_furnace: furnace(), station_workbench: workbench(),
 };
@@ -547,9 +547,10 @@ function seal() {
   }
   return im;
 }
-function smallSlot(result) { // the result slot gets a brass rim
-  const im = new Img(18, 18);
-  box(im, 0, 0, 18, 18, result ? C.br1 : C.sl0, (x, y) => x === 1 || y === 1 ? (result ? C.br2 : C.sl1) : x === 16 || y === 16 ? C.sl3 : C.sl2);
+function smallSlot(result) { // the result slot gets a brass rim; 'missing' = an ingredient you don't have enough of
+  const im = new Img(18, 18), miss = result === 'missing';
+  if (miss) result = false;
+  box(im, 0, 0, 18, 18, result ? C.br1 : miss ? C.r1 : C.sl0, (x, y) => x === 1 || y === 1 ? (result ? C.br2 : miss ? C.r0 : C.sl1) : x === 16 || y === 16 ? C.sl3 : C.sl2);
   return im;
 }
 const arrow = () => stamp(['...#...', '....#..', '######.', '....#..', '...#...'], { '#': C.ink });
@@ -586,6 +587,68 @@ function closeButton(pressed) {
   for (let i = 0; i < 5; i++) { im.set(4 + i, 3 + oy + i, C.pg0); im.set(8 - i, 3 + oy + i, C.pg0); }
   return im;
 }
+
+// ---- crafting ----
+// disabled buttons go flat and pale, like the faded slots: they read as printed on the page
+function flatButton(w, h) {
+  const im = new Img(w, h);
+  box(im, 0, 1, w, h - 1, C.pg4, (x, y) => y === 2 || x === 1 ? C.pg1 : C.pg2, 2);
+  return im;
+}
+// a wooden button (raised, pressed or disabled) with a glyph centred on its face; the glyph is drawn in `face`
+// with a dark drop shadow when raised, and engraved when disabled
+function iconButton(state, w, h, glyphRows) {
+  const im = state === 'disabled' ? flatButton(w, h) : button(state === 'pressed', w, h);
+  const g = stamp(glyphRows, { '#': C.pg0 }), gx = Math.floor((w - g.w) / 2), gy = Math.floor((h - 2 - g.h) / 2) + (state === 'normal' ? 0 : 1);
+  if (state === 'normal') im.blit(g.map(() => C.sl0), gx, gy + 1);
+  im.blit(state === 'disabled' ? g.map(() => C.pg3) : g, gx, gy);
+  return im;
+}
+const PLUS = ['..#..', '..#..', '#####', '..#..', '..#..'], MINUS = ['#####'], CHECK = ['....#', '...##', '#.##.', '###..', '.#...'];
+// 18x18 craft button: a hammer, the same height as the recipe slots it sits next to
+function craftButton(state) {
+  const im = state === 'disabled' ? flatButton(18, 18) : button(state === 'pressed', 18, 18);
+  const ham = glyph([ // upright hammer: steel head with a striking face on the left, wooden handle
+    'aaaabbbb.', 'abbbbbbcc', 'aabbbbcc.', '...wd....', '...wd....', '...wd....', '...wd....', '...wd....',
+  ], [C.m3, C.m2, C.m1], { w: C.w2, d: C.w0 });
+  const oy = state === 'normal' ? 0 : 1;
+  im.blit(state === 'disabled' ? ham.map(c => c === C.ol ? C.pg3 : C.pg2) : ham, 4, 2 + oy);
+  return im;
+}
+// 10x18 "more" button beside it: opens the amount popover
+const moreButton = state => iconButton(state, 10, 18, ['.#.', '###', '.#.']);
+// 13x13 stepper buttons in the amount popover
+const stepper = (kind, state) => iconButton(state, 13, 13, { minus: MINUS, plus: PLUS, ok: CHECK }[kind]);
+// sunken light text field (nine-slice, 4px caps): the search box without its magnifier, used for the amount
+function field(w = 24) {
+  const im = new Img(w, 13);
+  box(im, 0, 0, w, 13, C.pg4, (x, y) => x === 1 || y === 1 ? C.pg3 : y === 11 ? C.pgI : C.pg0, 2);
+  return im;
+}
+// floating parchment card (nine-slice, 5px caps) with a 1px drop shadow to the bottom-right, and its pointer
+function popover(w = 24, h = 24) {
+  const im = new Img(w, h);
+  box(im, 1, 1, w - 1, h - 1, C.pg4, () => C.pg4, 2); // shadow
+  box(im, 0, 0, w - 1, h - 1, C.ol, (x, y) => y === 1 || x === 1 ? C.pg0 : y === h - 3 || x === w - 3 ? C.pg2 : C.pg1, 2);
+  return im;
+}
+function popoverTail(up) { // 9x5, overlaps the popover's edge by 1 row so the outline opens into it
+  const rows = ['....#....', '...#a#...', '..#aaa#..', '.#aaaaa#.', '#aaaaaaa#'];
+  const im = stamp(up ? rows : rows.slice().reverse(), { '#': C.ol, a: C.pg1 });
+  if (up) im.set(4, 1, C.pg0);
+  return im;
+}
+// list row highlight behind a search result (nine-slice, 3px caps): hover and selected
+function listRow(selected, w = 24, h = 18) {
+  const im = new Img(w, h);
+  box(im, 0, 0, w, h, selected ? C.br1 : C.pg3, (x, y) => selected && x === 1 ? C.br2 : y === h - 2 ? C.pg1 : C.pg0, 2);
+  return im;
+}
+// 7x7 ink glyphs: recent-crafts clock, clear-search cross
+const GLYPHS7 = {
+  clock: stamp(['.#####.', '#..a..#', '#..a..#', '#..aa.#', '#.....#', '#.....#', '.#####.'], { '#': C.ink2, a: C.ink }),
+  clear: stamp(['#.....#', '.#...#.', '..#.#..', '...#...', '..#.#..', '.#...#.', '#.....#'], { '#': C.ink2 }),
+};
 
 // ---- nine-slice panels, bars, scrollbar ----
 function panel(kind, w, h) {
@@ -649,7 +712,32 @@ const count = (S, xr, y, n) => { if (n !== 1) textR(S, xr, y, String(n), C.pg0, 
 // "main" is the bottom layer the build always creates; here it holds the bookmarks, which sit under the book.
 // All baked text is on "text" (the engine draws its own), example item icons in the item card on "item_icons".
 const LAYERS = ['main', 'book', 'categories', 'search', 'grid', 'scrollbar', 'actions', 'equipment', 'hero', 'stats', 'bars',
-  'item_header', 'item_card', 'item_icons', 'cursor', 'text'];
+  'item_header', 'item_card', 'crafting', 'item_icons', 'cursor', 'text', 'popover'];
+
+// crafting tab: only recipes made by hand in the bag; anything that needs a station (furnace, cauldron, workbench)
+// is crafted at that block and only shows up under USES. Recipes as [name, category, [[item, n]], [result, n]]
+const HAVE = { herb_green: 6, herb_red: 3, herb_blue: 2, gem: 0 };
+const CRAFTS = {
+  salve: ['UNGUENTO', 'CONSUMIBLE', [['herb_green', 2], ['herb_red', 1]], ['salve', 1]],
+  seeds: ['SEMILLAS', 'MATERIAL', [['herb_green', 1]], ['seeds', 3]],
+  salve_blue: ['UNGUENTO AZUL', 'CONSUMIBLE', [['herb_blue', 2], ['herb_green', 1], ['gem', 1]], ['salve_blue', 1]],
+};
+const canMake = ([, , ins]) => Math.min(...ins.map(([it, n]) => Math.floor((HAVE[it] || 0) / n)));
+// recipe row, slots at y: ingredients right-aligned up to the arrow (room for 4), result, craft and "more" buttons;
+// an ingredient you are short of gets a red slot and a red count
+function craftRow(L, y, recipe, more = 'normal') {
+  const [, , ins, [out, n]] = recipe, K = L.crafting, I = L.item_icons, ok = canMake(recipe) > 0;
+  ins.forEach(([item, k], j) => {
+    const x = 359 - 22 * (ins.length - 1 - j), miss = (HAVE[item] || 0) < k;
+    K.blit(smallSlot(miss ? 'missing' : false), x, y); I.blit(ICONS[item], x + 1, y + 1);
+    if (k !== 1 || miss) textR(I, x + 16, y + 11, String(k), miss ? C.r3 : C.pg0, C.ol);
+    if (j < ins.length - 1) text(L.text, x + 19, y + 6, '+', C.ink);
+  });
+  K.blit(arrow(), 380, y + 6);
+  K.blit(smallSlot(true), 389, y); I.blit(ICONS[out], 390, y + 1); count(I, 405, y + 11, n);
+  K.blit(craftButton(ok ? 'normal' : 'disabled'), 411, y);
+  K.blit(moreButton(ok ? more : 'disabled'), 431, y);
+}
 function screen(f, view) {
   const L = Object.fromEntries(LAYERS.map(n => [n, new Img(480, 270)]));
   const T = L.text;
@@ -713,23 +801,66 @@ function screen(f, view) {
   }
   L.bars.hline(271, 443, 125, C.pg3); L.bars.hline(272, 444, 126, C.pg0);
 
-  // ---- right page: selected item header ----
-  L.item_header.blit(slot('normal'), 271, 131); L.item_icons.blit(ICONS.herb_green, 274, 134);
-  text(T, 298, 134, 'GREEN HERB', C.ink); text(T, 298, 143, 'CONSUMABLE, MATERIAL', C.ink2);
-  textR(T, 443, 134, 'x6', C.ink);
-  L.item_header.blit(STATS.hp, 416, 141); textR(T, 443, 143, '+120', C.r1);
+  // ---- right page: selected item header; on the crafting tab it holds the recipe search instead ----
+  const crafting = view.startsWith('craft');
+  if (crafting) {
+    const query = { craft: '', craft_search: 'UNGUENTO', craft_recipe: 'UNGUENTO', craft_amount: 'UNGUENTO' }[view];
+    L.crafting.blit(search(173), 271, 135);
+    if (query) { text(T, 286, 139, query, C.ink); L.crafting.blit(GLYPHS7.clear, 433, 138); }
+    else text(T, 286, 139, 'BUSCAR RECETA...', C.pg3);
+  } else {
+    L.item_header.blit(slot('normal'), 271, 131); L.item_icons.blit(ICONS.herb_green, 274, 134);
+    text(T, 298, 134, 'GREEN HERB', C.ink); text(T, 298, 143, 'CONSUMABLE, MATERIAL', C.ink2);
+    textR(T, 443, 134, 'x6', C.ink);
+    L.item_header.blit(STATS.hp, 416, 141); textR(T, 443, 143, '+120', C.r1);
+  }
 
-  // ---- right page: item card with tabs ----
+  // ---- right page: item card with tabs; crafting is the first one and opens by default ----
   const K = L.item_card;
   K.blit(panel('card', 173, 78), 271, 167);
   let tx = 274;
-  for (const [id, label] of [['info', 'INFO'], ['obtain', 'HOW TO GET'], ['uses', 'USES']]) {
-    const w = textW(label) + 12, sel = id === view;
+  for (const [id, label] of [['craft', 'CRAFTEO'], ['info', 'INFO'], ['obtain', 'COMO CONSEGUIR'], ['uses', 'USOS']]) {
+    const w = textW(label) + 12, sel = id === view.split('_')[0];
     K.blit(subtab(sel, w), tx, 156);
     text(T, tx + 6, 160, label, sel ? C.ink : C.ink2);
     tx += w + 2;
   }
-  if (view === 'info') {
+  const dots = (x0, x1, y) => { for (let x = x0; x <= x1; x += 2) K.set(x, y, C.pg3); };
+  if (view === 'craft') { // empty search: the last recipes crafted, as many as fit, no scrolling
+    L.crafting.blit(GLYPHS7.clock, 277, 170); text(T, 287, 171, 'RECIENTES', C.ink2);
+    [CRAFTS.salve, CRAFTS.seeds, CRAFTS.salve_blue].forEach((r, i) => {
+      craftRow(L, 180 + i * 22, r);
+      if (i < 2) dots(277, 437, 199 + i * 22);
+    });
+  } else if (view === 'craft_search') { // matching recipes; hover highlights a row, a click opens it
+    [CRAFTS.salve, CRAFTS.salve_blue].forEach((r, i) => {
+      const y = 170 + i * 20, n = canMake(r);
+      if (i === 0) L.crafting.blit(listRow(false, 167), 274, y);
+      L.item_icons.blit(ICONS[r[3][0]], 277, y + 1);
+      text(T, 297, y + 7, r[0], C.ink); textR(T, 436, y + 7, 'x' + n, n ? C.ink : C.r1);
+    });
+  } else if (view === 'craft_recipe' || view === 'craft_amount') { // one recipe: its category and what you have of each ingredient
+    const r = CRAFTS.salve;
+    text(T, 278, 171, r[0], C.ink); textR(T, 436, 171, r[1], C.ink2);
+    craftRow(L, 180, r, view === 'craft_amount' ? 'pressed' : 'normal');
+    dots(278, 436, 201);
+    r[2].forEach(([item, k], i) => {
+      const y = 205 + i * 9, have = HAVE[item] || 0, v = `${have}/${k}`, name = { herb_green: 'HIERBA VERDE', herb_red: 'HIERBA ROJA' }[item];
+      text(T, 278, y, name, C.ink2); textR(T, 436, y, v, have >= k ? C.g1 : C.r1);
+      dots(278 + textW(name) + 3, 436 - textW(v) - 3, y + 4);
+    });
+    text(T, 278, 234, 'PUEDES CREAR', C.ink2); textR(T, 436, 234, String(canMake(r)), C.ink);
+    dots(278 + textW('PUEDES CREAR') + 3, 436 - 3 - 3, 238);
+    if (view === 'craft_amount') { // amount popover under the "more" button: - [n] + MAX ok
+      const P = L.popover, px = 333, py = 203;
+      P.blit(popover(109, 22), px, py); P.blit(popoverTail(true), 431, py - 4);
+      P.blit(stepper('minus', 'normal'), px + 4, py + 4);
+      P.blit(field(26), px + 19, py + 4); textR(P, px + 35, py + 8, '3', C.ink);
+      P.blit(stepper('plus', 'disabled'), px + 47, py + 4);
+      P.blit(button(false, 25), px + 63, py + 4); text(P, px + 69, py + 8, 'MAX', C.sl0); text(P, px + 69, py + 7, 'MAX', C.pg0);
+      P.blit(stepper('ok', 'normal'), px + 91, py + 4);
+    }
+  } else if (view === 'info') {
     text(T, 278, 173, 'RESTORES A SMALL AMOUNT OF HEALTH.', C.ink);
     text(T, 278, 181, 'COMMON IN SUNNY MEADOWS.', C.ink2);
     for (let x = 278; x <= 436; x += 2) K.set(x, 191, C.pg3);
@@ -774,31 +905,44 @@ function writeSprite(name, tags) {
 const one = img => [{ img, ms: 100 }];
 const each = (names, fn) => Object.fromEntries(names.map(n => [n, one(fn(n))]));
 
-writeSprite('ui_inventory', Object.fromEntries(['info', 'obtain', 'uses'].map(v => [v, [0, 1].map(f => {
-  const { main, ...layers } = screen(f, v);
-  return { img: main, layers, ms: 300 };
-})])));
-writeSprite('ui_book', { book: one(book()) });
-writeSprite('ui_tab', Object.fromEntries(Object.keys(RIBBONS).flatMap(c => [[c, one(tab(RIBBONS[c], false))], [c + '_selected', one(tab(RIBBONS[c], true))]])));
-writeSprite('ui_category', each(['normal', 'selected'], n => category(n === 'selected')));
-writeSprite('ui_slot', {
-  ...each(['normal', 'selected', 'locked', 'unavailable', 'faded'], n => slot(n)),
-  ...each(['head', 'body', 'feet', 'weapon', 'offhand', 'accessory'].map(n => 'equip_' + n),
-    n => slot('normal', ICONS[{ equip_head: 'helmet', equip_body: 'armor', equip_feet: 'boots', equip_weapon: 'sword', equip_offhand: 'shield', equip_accessory: 'ring' }[n]])),
-});
-writeSprite('ui_cursor', { pulse: [{ img: cursor(0), ms: 300 }, { img: cursor(1), ms: 300 }] });
-writeSprite('ui_icon', each(Object.keys(ICONS), n => ICONS[n]));
-writeSprite('ui_stat', each(Object.keys(STATS), n => STATS[n]));
-writeSprite('ui_socket', { socket: one(socket()) });
-writeSprite('ui_seal', { seal: one(seal()) });
-writeSprite('ui_slot_small', { normal: one(smallSlot(false)), result: one(smallSlot(true)) });
-writeSprite('ui_arrow', { arrow: one(arrow()) });
-writeSprite('ui_subtab', each(['normal', 'selected'], n => subtab(n === 'selected')));
-writeSprite('ui_search', { field: one(search()) });
-writeSprite('ui_statbar', { track: one(statbar('track', 40)), ...each(Object.keys(STAT_FILL), n => statbar(n, 40)) });
-writeSprite('ui_button', each(['normal', 'pressed'], n => button(n === 'pressed')));
-writeSprite('ui_close', each(['normal', 'pressed'], n => closeButton(n === 'pressed')));
-writeSprite('ui_panel', each(['info', 'window', 'inset', 'stats', 'card'], n => panel(n, 24, 24)));
-writeSprite('ui_bar', { frame: one(bar('frame', 64)), ...each(['hp', 'mp', 'xp'], n => bar(n, 64)) });
-writeSprite('ui_scroll', { track: one(scroll('track', 24)), thumb: one(scroll('thumb', 24)) });
-console.log('wrote ui_* sprites');
+// the HUD generator (sprites/ui_hud) requires this file for its parts, so only write when run directly
+module.exports = { C, Img, box, rounded, bevel, stamp, text, textR, textW, slot, cursor, socket, bar, panel, ICONS, writeSprite, one };
+if (require.main === module) {
+  writeSprite('ui_inventory', Object.fromEntries(['craft', 'craft_search', 'craft_recipe', 'craft_amount', 'info', 'obtain', 'uses'].map(v => [v, [0, 1].map(f => {
+    const { main, ...layers } = screen(f, v);
+    return { img: main, layers, ms: 300 };
+  })])));
+  writeSprite('ui_book', { book: one(book()) });
+  writeSprite('ui_tab', Object.fromEntries(Object.keys(RIBBONS).flatMap(c => [[c, one(tab(RIBBONS[c], false))], [c + '_selected', one(tab(RIBBONS[c], true))]])));
+  writeSprite('ui_category', each(['normal', 'selected'], n => category(n === 'selected')));
+  writeSprite('ui_slot', {
+    ...each(['normal', 'selected', 'locked', 'unavailable', 'faded'], n => slot(n)),
+    ...each(['head', 'body', 'feet', 'weapon', 'offhand', 'accessory'].map(n => 'equip_' + n),
+      n => slot('normal', ICONS[{ equip_head: 'helmet', equip_body: 'armor', equip_feet: 'boots', equip_weapon: 'sword', equip_offhand: 'shield', equip_accessory: 'ring' }[n]])),
+  });
+  writeSprite('ui_cursor', { pulse: [{ img: cursor(0), ms: 300 }, { img: cursor(1), ms: 300 }] });
+  writeSprite('ui_icon', each(Object.keys(ICONS), n => ICONS[n]));
+  writeSprite('ui_stat', each(Object.keys(STATS), n => STATS[n]));
+  writeSprite('ui_socket', { socket: one(socket()) });
+  writeSprite('ui_seal', { seal: one(seal()) });
+  writeSprite('ui_slot_small', { normal: one(smallSlot(false)), result: one(smallSlot(true)), missing: one(smallSlot('missing')) });
+  const STATES = ['normal', 'pressed', 'disabled'];
+  writeSprite('ui_craft', each(STATES, craftButton));
+  writeSprite('ui_more', each(STATES, moreButton));
+  writeSprite('ui_stepper', Object.fromEntries(['minus', 'plus', 'ok'].flatMap(k => STATES.map(s => [s === 'normal' ? k : `${k}_${s}`, one(stepper(k, s))]))));
+  writeSprite('ui_field', { field: one(field()) });
+  writeSprite('ui_popover', { panel: one(popover()) });
+  writeSprite('ui_popover_tail', { up: one(popoverTail(true)), down: one(popoverTail(false)) });
+  writeSprite('ui_list_row', each(['hover', 'selected'], n => listRow(n === 'selected')));
+  writeSprite('ui_glyph', each(Object.keys(GLYPHS7), n => GLYPHS7[n]));
+  writeSprite('ui_arrow', { arrow: one(arrow()) });
+  writeSprite('ui_subtab', each(['normal', 'selected'], n => subtab(n === 'selected')));
+  writeSprite('ui_search', { field: one(search()) });
+  writeSprite('ui_statbar', { track: one(statbar('track', 40)), ...each(Object.keys(STAT_FILL), n => statbar(n, 40)) });
+  writeSprite('ui_button', each(['normal', 'pressed'], n => button(n === 'pressed')));
+  writeSprite('ui_close', each(['normal', 'pressed'], n => closeButton(n === 'pressed')));
+  writeSprite('ui_panel', each(['info', 'window', 'inset', 'stats', 'card'], n => panel(n, 24, 24)));
+  writeSprite('ui_bar', { frame: one(bar('frame', 64)), ...each(['hp', 'mp', 'xp'], n => bar(n, 64)) });
+  writeSprite('ui_scroll', { track: one(scroll('track', 24)), thumb: one(scroll('thumb', 24)) });
+  console.log('wrote ui_* sprites');
+}

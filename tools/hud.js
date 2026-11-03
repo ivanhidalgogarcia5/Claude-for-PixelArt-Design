@@ -18,7 +18,7 @@ const PAL = {
   1: '8fb565', 2: '6c9a52', 3: '467a4c', 4: '2f5a45', 5: '3f7fb5', 6: '74b4d6', 7: 'e2c98a', 8: 'b89a66', 9: 'c2d6dc',
 };
 
-const RAMP = { health: 'abcde', mana: 'fghij', stamina: 'klmno', hunger: 'pqrst', level: 'uvwxy' };
+const RAMP = { health: 'abcde', mana: 'fghij', stamina: 'klmno', hunger: 'pqrst', level: 'uvwxy', magic: 'uvwxy' };
 const BRIGHTER = {};
 for (const r of Object.values(RAMP)) [...r].forEach((k, i) => { BRIGHTER[k] = r[Math.min(i + 1, 4)]; });
 BRIGHTER.U = 'L'; BRIGHTER.L = 'K';
@@ -29,6 +29,7 @@ const ICON = {
   hunger: ['...AAAA..', '..AssrrA.', '.AssrrrqA', '.AsrrrrqA', '.ArrrrqA.', '..ArqqA..', '.AKAAA...', 'AKKA.....', '.AKA.....'],
   level: ['....A....', '...ALA...', 'AAAAKLAAA', 'ALKKKLLUA', '.ALKLLUA.', '..ALLLA..', '.ALLAUUA.', '.ALA.AUA.', '.AA...AA.'],
   mana: ['....A....', '...AiA...', '...AiA...', '..AjihA..', '.AjihhgA.', '.AihhhgA.', '.AihhggA.', '..AhggA..', '...AAA...'],
+  magic: ['....A....', '...AyA...', '...AxA...', '.AAywwAA.', 'AyxwwwvvA', '.AAwvvAA.', '...AvA...', '...AvA...', '....A....'],
 };
 
 const BARS = ['health', 'mana', 'stamina', 'hunger', 'level'];
@@ -78,13 +79,14 @@ function fillPixel(bar, x, y, t, w) {
       const by = 4 - Math.floor(mod(t + ph, T) / 4);
       if (by >= 1 && x === bx + (by % 2) && y === by) i = 3;
     }
-  } else if (bar === 'level') { // one sweep per loop plus gold twinkles
+  } else if (bar === 'level' || bar === 'magic') { // one sweep per loop plus twinkles: gold for level, white for magic
     const u = mod(x + y - 3 * t, 3 * T);
     if (u < 5) i += u === 2 ? 2 : 1;
     for (const [sx, ph, sy] of spots(w, [0, 8, 15, 4], [2, 1, 3, 2])) {
       const p = mod(t + ph, T), dx = Math.abs(x - sx), dy = Math.abs(y - sy);
-      if (p < 6 && dx === 0 && dy === 0) return p >= 2 && p < 4 ? 'K' : 'L';
-      if (p >= 2 && p < 4 && dx + dy === 1) return 'L';
+      const [lo, hi] = bar === 'magic' ? ['x', 'y'] : ['L', 'K'];
+      if (p < 6 && dx === 0 && dy === 0) return p >= 2 && p < 4 ? hi : lo;
+      if (p >= 2 && p < 4 && dx + dy === 1) return lo;
     }
   }
   return r[Math.min(i, 4)];

@@ -1,0 +1,10 @@
+---- 100
+...CCC...
+..CJKKC..
+.CJJKKLC.
+.CJKKKLC.
+.CCCCCCC.
+.CKCKCLC.
+.CKKKKLC.
+..CKKLC..
+...CCC...

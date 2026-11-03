@@ -1,0 +1,103 @@
+{ "frames": [
+   {
+    "filename": "ui_stepper 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 1.aseprite",
+    "frame": { "x": 0, "y": 13, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 2.aseprite",
+    "frame": { "x": 0, "y": 26, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 3.aseprite",
+    "frame": { "x": 0, "y": 39, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 4.aseprite",
+    "frame": { "x": 0, "y": 52, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 5.aseprite",
+    "frame": { "x": 0, "y": 65, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 6.aseprite",
+    "frame": { "x": 0, "y": 78, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 7.aseprite",
+    "frame": { "x": 0, "y": 91, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_stepper 8.aseprite",
+    "frame": { "x": 0, "y": 104, "w": 13, "h": 13 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 13, "h": 13 },
+    "sourceSize": { "w": 13, "h": 13 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_stepper_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 13, "h": 117 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "minus", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "minus_disabled", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "minus_pressed", "from": 2, "to": 2, "direction": "forward", "color": "#000000ff" },
+   { "name": "ok", "from": 3, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "ok_disabled", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "ok_pressed", "from": 5, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "plus", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "plus_disabled", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "plus_pressed", "from": 8, "to": 8, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

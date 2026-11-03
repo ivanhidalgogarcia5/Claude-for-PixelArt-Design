@@ -1,0 +1,8 @@
+---- 100
+.AAAAA.
+A..B..A
+A..B..A
+A..BB.A
+A.....A
+A.....A
+.AAAAA.

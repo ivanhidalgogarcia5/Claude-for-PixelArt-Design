@@ -268,6 +268,15 @@
     "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
     "sourceSize": { "w": 16, "h": 16 },
     "duration": 100
+   },
+   {
+    "filename": "ui_icon 30.aseprite",
+    "frame": { "x": 0, "y": 480, "w": 16, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 16, "h": 16 },
+    "sourceSize": { "w": 16, "h": 16 },
+    "duration": 100
    }
  ],
  "meta": {
@@ -275,7 +284,7 @@
   "version": "1.x-dev",
   "image": "ui_icon_sheet.png",
   "format": "RGBA8888",
-  "size": { "w": 16, "h": 480 },
+  "size": { "w": 16, "h": 496 },
   "scale": "1",
   "frameTags": [
    { "name": "armor", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
@@ -299,15 +308,16 @@
    { "name": "potion_red", "from": 18, "to": 18, "direction": "forward", "color": "#000000ff" },
    { "name": "ring", "from": 19, "to": 19, "direction": "forward", "color": "#000000ff" },
    { "name": "salve", "from": 20, "to": 20, "direction": "forward", "color": "#000000ff" },
-   { "name": "seeds", "from": 21, "to": 21, "direction": "forward", "color": "#000000ff" },
-   { "name": "shield", "from": 22, "to": 22, "direction": "forward", "color": "#000000ff" },
-   { "name": "station_cauldron", "from": 23, "to": 23, "direction": "forward", "color": "#000000ff" },
-   { "name": "station_furnace", "from": 24, "to": 24, "direction": "forward", "color": "#000000ff" },
-   { "name": "station_garden", "from": 25, "to": 25, "direction": "forward", "color": "#000000ff" },
-   { "name": "station_merchant", "from": 26, "to": 26, "direction": "forward", "color": "#000000ff" },
-   { "name": "station_sickle", "from": 27, "to": 27, "direction": "forward", "color": "#000000ff" },
-   { "name": "station_workbench", "from": 28, "to": 28, "direction": "forward", "color": "#000000ff" },
-   { "name": "sword", "from": 29, "to": 29, "direction": "forward", "color": "#000000ff" }
+   { "name": "salve_blue", "from": 21, "to": 21, "direction": "forward", "color": "#000000ff" },
+   { "name": "seeds", "from": 22, "to": 22, "direction": "forward", "color": "#000000ff" },
+   { "name": "shield", "from": 23, "to": 23, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_cauldron", "from": 24, "to": 24, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_furnace", "from": 25, "to": 25, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_garden", "from": 26, "to": 26, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_merchant", "from": 27, "to": 27, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_sickle", "from": 28, "to": 28, "direction": "forward", "color": "#000000ff" },
+   { "name": "station_workbench", "from": 29, "to": 29, "direction": "forward", "color": "#000000ff" },
+   { "name": "sword", "from": 30, "to": 30, "direction": "forward", "color": "#000000ff" }
   ]
  }
 }
