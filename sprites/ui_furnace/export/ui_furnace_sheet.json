@@ -1,0 +1,107 @@
+{ "frames": [
+   {
+    "filename": "ui_furnace 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 1.aseprite",
+    "frame": { "x": 0, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 2.aseprite",
+    "frame": { "x": 0, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_furnace 3.aseprite",
+    "frame": { "x": 232, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_furnace 4.aseprite",
+    "frame": { "x": 0, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 5.aseprite",
+    "frame": { "x": 232, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 6.aseprite",
+    "frame": { "x": 464, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 7.aseprite",
+    "frame": { "x": 696, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 8.aseprite",
+    "frame": { "x": 928, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace 9.aseprite",
+    "frame": { "x": 1160, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_furnace_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 1392, "h": 1024 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_cold", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_done", "from": 2, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_smelting", "from": 4, "to": 9, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{ "frames": [
+   {
+    "filename": "ui_drying_rack 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_drying_rack 1.aseprite",
+    "frame": { "x": 0, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_drying_rack 2.aseprite",
+    "frame": { "x": 232, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_drying_rack_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 464, "h": 512 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo", "from": 1, "to": 2, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

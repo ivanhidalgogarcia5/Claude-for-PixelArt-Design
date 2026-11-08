@@ -1,0 +1,97 @@
+{ "frames": [
+   {
+    "filename": "ui_anvil 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_anvil 1.aseprite",
+    "frame": { "x": 0, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 140
+   },
+   {
+    "filename": "ui_anvil 2.aseprite",
+    "frame": { "x": 232, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 140
+   },
+   {
+    "filename": "ui_anvil 3.aseprite",
+    "frame": { "x": 464, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 140
+   },
+   {
+    "filename": "ui_anvil 4.aseprite",
+    "frame": { "x": 696, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 140
+   },
+   {
+    "filename": "ui_anvil 5.aseprite",
+    "frame": { "x": 0, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 70
+   },
+   {
+    "filename": "ui_anvil 6.aseprite",
+    "frame": { "x": 232, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 70
+   },
+   {
+    "filename": "ui_anvil 7.aseprite",
+    "frame": { "x": 464, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 70
+   },
+   {
+    "filename": "ui_anvil 8.aseprite",
+    "frame": { "x": 696, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 70
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_anvil_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 928, "h": 768 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo", "from": 1, "to": 4, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_sparks", "from": 5, "to": 8, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

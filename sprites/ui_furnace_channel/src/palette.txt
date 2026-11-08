@@ -1,0 +1,4 @@
+A=fff6c0
+B=ffd24c
+C=ff8c24
+D=e8461a

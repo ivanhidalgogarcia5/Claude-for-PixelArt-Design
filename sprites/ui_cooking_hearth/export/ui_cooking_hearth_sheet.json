@@ -1,0 +1,254 @@
+{ "frames": [
+   {
+    "filename": "ui_cooking_hearth 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 1.aseprite",
+    "frame": { "x": 0, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 2.aseprite",
+    "frame": { "x": 0, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 3.aseprite",
+    "frame": { "x": 232, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 4.aseprite",
+    "frame": { "x": 464, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 5.aseprite",
+    "frame": { "x": 696, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 6.aseprite",
+    "frame": { "x": 928, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 7.aseprite",
+    "frame": { "x": 1160, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 8.aseprite",
+    "frame": { "x": 0, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_cooking_hearth 9.aseprite",
+    "frame": { "x": 232, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_cooking_hearth 10.aseprite",
+    "frame": { "x": 0, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cooking_hearth 11.aseprite",
+    "frame": { "x": 232, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cooking_hearth 12.aseprite",
+    "frame": { "x": 464, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cooking_hearth 13.aseprite",
+    "frame": { "x": 696, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cooking_hearth 14.aseprite",
+    "frame": { "x": 0, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 15.aseprite",
+    "frame": { "x": 232, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 16.aseprite",
+    "frame": { "x": 464, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 17.aseprite",
+    "frame": { "x": 696, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 18.aseprite",
+    "frame": { "x": 928, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 19.aseprite",
+    "frame": { "x": 1160, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 20.aseprite",
+    "frame": { "x": 0, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 21.aseprite",
+    "frame": { "x": 232, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 22.aseprite",
+    "frame": { "x": 464, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 23.aseprite",
+    "frame": { "x": 696, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 24.aseprite",
+    "frame": { "x": 928, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cooking_hearth 25.aseprite",
+    "frame": { "x": 1160, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_cooking_hearth_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 1392, "h": 1792 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_cold", "from": 1, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_cooking", "from": 2, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_done", "from": 8, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_embers", "from": 10, "to": 13, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_fire", "from": 14, "to": 19, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_stew", "from": 20, "to": 25, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

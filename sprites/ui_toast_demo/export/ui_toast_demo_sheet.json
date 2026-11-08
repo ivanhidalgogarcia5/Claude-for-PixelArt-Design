@@ -1,0 +1,23 @@
+{ "frames": [
+   {
+    "filename": "ui_toast_demo.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 57, "h": 25 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 57, "h": 25 },
+    "sourceSize": { "w": 57, "h": 25 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_toast_demo_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 57, "h": 25 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "demo", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

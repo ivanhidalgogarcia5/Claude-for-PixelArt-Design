@@ -25,6 +25,9 @@ tools/pixgen.js          helpers for generate.js: char canvas, lines, ellipses, 
 - The `.txt` files (or `generate.js`) are the source. Never hand-edit `<name>.aseprite` or `export/`: every build deletes and recreates them.
 - Every frame of every animation of a sprite has the same canvas size; the build fails otherwise. Keep the ground line on the same row (feet/base on row 14 of 16) except for deliberate jumps.
 - Directions: draw only S, SE, E, NE, N. W, SW and NW are horizontal flips of E, SE and NE, done by the user or the engine. Do not generate them.
+- World objects that must not turn with a_game's orbit camera (`sprites/stations`, `sprites/furnace`) are modelled in
+  `sprites/stations_kit.js` and rendered in 8 camera views: frame k+1 of each tag = camera yaw 45° + 45°·k, real turns
+  (never flips); the game picks k = round((yaw − 45) / 45) mod 8. Flat 2D drawings on them are `decal`s, not stamps.
 - Standard animations and frame counts: idle 4, move 4, attack 4 (anticipation, action, impact, recovery), death 5 (ends on a held frame, play once).
 - When several directions share poses, write a `generate.js` like `sprites/slime/generate.js` (poses without eyes + per-direction eyes) instead of hand-copying 60 grids; check its output by diffing against existing files before replacing them.
 - After building, look at the result: render a scaled sheet with

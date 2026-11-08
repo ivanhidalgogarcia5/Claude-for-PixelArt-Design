@@ -1,0 +1,68 @@
+{ "frames": [
+   {
+    "filename": "ui_furnace_smoke 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "sourceSize": { "w": 48, "h": 15 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_smoke 1.aseprite",
+    "frame": { "x": 48, "y": 0, "w": 48, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "sourceSize": { "w": 48, "h": 15 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_smoke 2.aseprite",
+    "frame": { "x": 96, "y": 0, "w": 48, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "sourceSize": { "w": 48, "h": 15 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_smoke 3.aseprite",
+    "frame": { "x": 144, "y": 0, "w": 48, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "sourceSize": { "w": 48, "h": 15 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_smoke 4.aseprite",
+    "frame": { "x": 192, "y": 0, "w": 48, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "sourceSize": { "w": 48, "h": 15 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_smoke 5.aseprite",
+    "frame": { "x": 240, "y": 0, "w": 48, "h": 15 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 15 },
+    "sourceSize": { "w": 48, "h": 15 },
+    "duration": 110
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_furnace_smoke_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 288, "h": 15 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "lit", "from": 0, "to": 5, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

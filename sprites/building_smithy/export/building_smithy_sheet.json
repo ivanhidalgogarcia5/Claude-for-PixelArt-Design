@@ -1,0 +1,50 @@
+{ "frames": [
+   {
+    "filename": "building_smithy 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 128, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 160 },
+    "sourceSize": { "w": 128, "h": 160 },
+    "duration": 160
+   },
+   {
+    "filename": "building_smithy 1.aseprite",
+    "frame": { "x": 128, "y": 0, "w": 128, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 160 },
+    "sourceSize": { "w": 128, "h": 160 },
+    "duration": 160
+   },
+   {
+    "filename": "building_smithy 2.aseprite",
+    "frame": { "x": 256, "y": 0, "w": 128, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 160 },
+    "sourceSize": { "w": 128, "h": 160 },
+    "duration": 160
+   },
+   {
+    "filename": "building_smithy 3.aseprite",
+    "frame": { "x": 384, "y": 0, "w": 128, "h": 160 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 128, "h": 160 },
+    "sourceSize": { "w": 128, "h": 160 },
+    "duration": 160
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "building_smithy_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 512, "h": 160 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "idle", "from": 0, "to": 3, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

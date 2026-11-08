@@ -1,0 +1,34 @@
+---- 400
+CCCEEEEEEEEEECCC
+CffffffffffffffC
+CffffffffffffffC
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+EffffffffffffffE
+CffffffffffffffC
+CffffffffffffffC
+CCCEEEEEEEEEECCC
+---- 400
+ccceeeeeeeeeeccc
+cggggggggggggggc
+cggggggggggggggc
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+egggggggggggggge
+cggggggggggggggc
+cggggggggggggggc
+ccceeeeeeeeeeccc

@@ -1,0 +1,597 @@
+{ "frames": [
+   {
+    "filename": "crystal_shrine_crystal 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 1.aseprite",
+    "frame": { "x": 32, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 2.aseprite",
+    "frame": { "x": 64, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 3.aseprite",
+    "frame": { "x": 96, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 4.aseprite",
+    "frame": { "x": 128, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 5.aseprite",
+    "frame": { "x": 160, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 6.aseprite",
+    "frame": { "x": 192, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 7.aseprite",
+    "frame": { "x": 224, "y": 0, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 8.aseprite",
+    "frame": { "x": 0, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 9.aseprite",
+    "frame": { "x": 32, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 10.aseprite",
+    "frame": { "x": 64, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 11.aseprite",
+    "frame": { "x": 96, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 12.aseprite",
+    "frame": { "x": 128, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 13.aseprite",
+    "frame": { "x": 160, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 14.aseprite",
+    "frame": { "x": 192, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 15.aseprite",
+    "frame": { "x": 224, "y": 40, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 16.aseprite",
+    "frame": { "x": 0, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 17.aseprite",
+    "frame": { "x": 32, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 18.aseprite",
+    "frame": { "x": 64, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 19.aseprite",
+    "frame": { "x": 96, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 20.aseprite",
+    "frame": { "x": 128, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 21.aseprite",
+    "frame": { "x": 160, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 22.aseprite",
+    "frame": { "x": 192, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 23.aseprite",
+    "frame": { "x": 224, "y": 80, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 24.aseprite",
+    "frame": { "x": 0, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 25.aseprite",
+    "frame": { "x": 32, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 26.aseprite",
+    "frame": { "x": 64, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 27.aseprite",
+    "frame": { "x": 96, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 28.aseprite",
+    "frame": { "x": 128, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 29.aseprite",
+    "frame": { "x": 160, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 30.aseprite",
+    "frame": { "x": 192, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 31.aseprite",
+    "frame": { "x": 224, "y": 120, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 32.aseprite",
+    "frame": { "x": 0, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 33.aseprite",
+    "frame": { "x": 32, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 34.aseprite",
+    "frame": { "x": 64, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 35.aseprite",
+    "frame": { "x": 96, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 36.aseprite",
+    "frame": { "x": 128, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 37.aseprite",
+    "frame": { "x": 160, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 38.aseprite",
+    "frame": { "x": 192, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 39.aseprite",
+    "frame": { "x": 224, "y": 160, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 40.aseprite",
+    "frame": { "x": 0, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 41.aseprite",
+    "frame": { "x": 32, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 42.aseprite",
+    "frame": { "x": 64, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 43.aseprite",
+    "frame": { "x": 96, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 44.aseprite",
+    "frame": { "x": 128, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 45.aseprite",
+    "frame": { "x": 160, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 46.aseprite",
+    "frame": { "x": 192, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 47.aseprite",
+    "frame": { "x": 224, "y": 200, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 48.aseprite",
+    "frame": { "x": 0, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 49.aseprite",
+    "frame": { "x": 32, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 50.aseprite",
+    "frame": { "x": 64, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 51.aseprite",
+    "frame": { "x": 96, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 52.aseprite",
+    "frame": { "x": 128, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 53.aseprite",
+    "frame": { "x": 160, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 54.aseprite",
+    "frame": { "x": 192, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 55.aseprite",
+    "frame": { "x": 224, "y": 240, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 56.aseprite",
+    "frame": { "x": 0, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 57.aseprite",
+    "frame": { "x": 32, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 58.aseprite",
+    "frame": { "x": 64, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 59.aseprite",
+    "frame": { "x": 96, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 60.aseprite",
+    "frame": { "x": 128, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 61.aseprite",
+    "frame": { "x": 160, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 62.aseprite",
+    "frame": { "x": 192, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   },
+   {
+    "filename": "crystal_shrine_crystal 63.aseprite",
+    "frame": { "x": 224, "y": 280, "w": 32, "h": 40 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 32, "h": 40 },
+    "sourceSize": { "w": 32, "h": 40 },
+    "duration": 110
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "crystal_shrine_crystal_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 256, "h": 320 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "view1", "from": 0, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "view2", "from": 8, "to": 15, "direction": "forward", "color": "#000000ff" },
+   { "name": "view3", "from": 16, "to": 23, "direction": "forward", "color": "#000000ff" },
+   { "name": "view4", "from": 24, "to": 31, "direction": "forward", "color": "#000000ff" },
+   { "name": "view5", "from": 32, "to": 39, "direction": "forward", "color": "#000000ff" },
+   { "name": "view6", "from": 40, "to": 47, "direction": "forward", "color": "#000000ff" },
+   { "name": "view7", "from": 48, "to": 55, "direction": "forward", "color": "#000000ff" },
+   { "name": "view8", "from": 56, "to": 63, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{ "frames": [
+   {
+    "filename": "ui_furnace_channel 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 1.aseprite",
+    "frame": { "x": 58, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 2.aseprite",
+    "frame": { "x": 116, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 3.aseprite",
+    "frame": { "x": 174, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 4.aseprite",
+    "frame": { "x": 232, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 5.aseprite",
+    "frame": { "x": 290, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 6.aseprite",
+    "frame": { "x": 348, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 7.aseprite",
+    "frame": { "x": 406, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 8.aseprite",
+    "frame": { "x": 464, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 9.aseprite",
+    "frame": { "x": 522, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 10.aseprite",
+    "frame": { "x": 580, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 11.aseprite",
+    "frame": { "x": 638, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 12.aseprite",
+    "frame": { "x": 696, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 13.aseprite",
+    "frame": { "x": 754, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 14.aseprite",
+    "frame": { "x": 812, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_furnace_channel 15.aseprite",
+    "frame": { "x": 870, "y": 0, "w": 58, "h": 19 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 58, "h": 19 },
+    "sourceSize": { "w": 58, "h": 19 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_furnace_channel_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 928, "h": 19 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "fill", "from": 0, "to": 15, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

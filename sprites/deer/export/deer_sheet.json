@@ -1,948 +1,768 @@
 { "frames": [
    {
     "filename": "deer 0.aseprite",
-    "frame": { "x": 0, "y": 0, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 0, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 90
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 100
    },
    {
     "filename": "deer 1.aseprite",
-    "frame": { "x": 56, "y": 0, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 0, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 160
    },
    {
     "filename": "deer 2.aseprite",
-    "frame": { "x": 112, "y": 0, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 0, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 3.aseprite",
-    "frame": { "x": 168, "y": 0, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 0, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 4.aseprite",
-    "frame": { "x": 224, "y": 0, "w": 56, "h": 60 },
+    "frame": { "x": 200, "y": 0, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 800
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 1000
    },
    {
     "filename": "deer 5.aseprite",
-    "frame": { "x": 0, "y": 60, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 50, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 90
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 100
    },
    {
     "filename": "deer 6.aseprite",
-    "frame": { "x": 56, "y": 60, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 50, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 160
    },
    {
     "filename": "deer 7.aseprite",
-    "frame": { "x": 112, "y": 60, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 50, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 8.aseprite",
-    "frame": { "x": 168, "y": 60, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 50, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 9.aseprite",
-    "frame": { "x": 224, "y": 60, "w": 56, "h": 60 },
+    "frame": { "x": 200, "y": 50, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 800
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 1000
    },
    {
     "filename": "deer 10.aseprite",
-    "frame": { "x": 0, "y": 120, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 100, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 90
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 100
    },
    {
     "filename": "deer 11.aseprite",
-    "frame": { "x": 56, "y": 120, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 100, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 160
    },
    {
     "filename": "deer 12.aseprite",
-    "frame": { "x": 112, "y": 120, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 100, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 13.aseprite",
-    "frame": { "x": 168, "y": 120, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 100, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 14.aseprite",
-    "frame": { "x": 224, "y": 120, "w": 56, "h": 60 },
+    "frame": { "x": 200, "y": 100, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 800
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 1000
    },
    {
     "filename": "deer 15.aseprite",
-    "frame": { "x": 0, "y": 180, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 150, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 90
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 100
    },
    {
     "filename": "deer 16.aseprite",
-    "frame": { "x": 56, "y": 180, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 150, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 160
    },
    {
     "filename": "deer 17.aseprite",
-    "frame": { "x": 112, "y": 180, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 150, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
-   },
-   {
-    "filename": "deer 18.aseprite",
-    "frame": { "x": 168, "y": 180, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
-   },
-   {
-    "filename": "deer 19.aseprite",
-    "frame": { "x": 224, "y": 180, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 800
-   },
-   {
-    "filename": "deer 20.aseprite",
-    "frame": { "x": 0, "y": 240, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 90
-   },
-   {
-    "filename": "deer 21.aseprite",
-    "frame": { "x": 56, "y": 240, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 150
    },
    {
-    "filename": "deer 22.aseprite",
-    "frame": { "x": 112, "y": 240, "w": 56, "h": 60 },
+    "filename": "deer 18.aseprite",
+    "frame": { "x": 150, "y": 150, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
+   },
+   {
+    "filename": "deer 19.aseprite",
+    "frame": { "x": 200, "y": 150, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 1000
+   },
+   {
+    "filename": "deer 20.aseprite",
+    "frame": { "x": 0, "y": 200, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 100
+   },
+   {
+    "filename": "deer 21.aseprite",
+    "frame": { "x": 50, "y": 200, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 160
+   },
+   {
+    "filename": "deer 22.aseprite",
+    "frame": { "x": 100, "y": 200, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 23.aseprite",
-    "frame": { "x": 168, "y": 240, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 200, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 140
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 150
    },
    {
     "filename": "deer 24.aseprite",
-    "frame": { "x": 224, "y": 240, "w": 56, "h": 60 },
+    "frame": { "x": 200, "y": 200, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 800
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 1000
    },
    {
     "filename": "deer 25.aseprite",
-    "frame": { "x": 0, "y": 300, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 250, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 340
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 200
    },
    {
     "filename": "deer 26.aseprite",
-    "frame": { "x": 56, "y": 300, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 250, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 300
-   },
-   {
-    "filename": "deer 27.aseprite",
-    "frame": { "x": 112, "y": 300, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 260
    },
    {
-    "filename": "deer 28.aseprite",
-    "frame": { "x": 168, "y": 300, "w": 56, "h": 60 },
+    "filename": "deer 27.aseprite",
+    "frame": { "x": 100, "y": 250, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 220
+   },
+   {
+    "filename": "deer 28.aseprite",
+    "frame": { "x": 150, "y": 250, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 300
    },
    {
     "filename": "deer 29.aseprite",
-    "frame": { "x": 0, "y": 360, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 300, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 340
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 200
    },
    {
     "filename": "deer 30.aseprite",
-    "frame": { "x": 56, "y": 360, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 300, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 300
-   },
-   {
-    "filename": "deer 31.aseprite",
-    "frame": { "x": 112, "y": 360, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 260
    },
    {
-    "filename": "deer 32.aseprite",
-    "frame": { "x": 168, "y": 360, "w": 56, "h": 60 },
+    "filename": "deer 31.aseprite",
+    "frame": { "x": 100, "y": 300, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 220
+   },
+   {
+    "filename": "deer 32.aseprite",
+    "frame": { "x": 150, "y": 300, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 300
    },
    {
     "filename": "deer 33.aseprite",
-    "frame": { "x": 0, "y": 420, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 350, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 340
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 200
    },
    {
     "filename": "deer 34.aseprite",
-    "frame": { "x": 56, "y": 420, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 350, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 300
-   },
-   {
-    "filename": "deer 35.aseprite",
-    "frame": { "x": 112, "y": 420, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 260
    },
    {
-    "filename": "deer 36.aseprite",
-    "frame": { "x": 168, "y": 420, "w": 56, "h": 60 },
+    "filename": "deer 35.aseprite",
+    "frame": { "x": 100, "y": 350, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 220
+   },
+   {
+    "filename": "deer 36.aseprite",
+    "frame": { "x": 150, "y": 350, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 300
    },
    {
     "filename": "deer 37.aseprite",
-    "frame": { "x": 0, "y": 480, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 400, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 340
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 200
    },
    {
     "filename": "deer 38.aseprite",
-    "frame": { "x": 56, "y": 480, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 400, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 300
-   },
-   {
-    "filename": "deer 39.aseprite",
-    "frame": { "x": 112, "y": 480, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 260
    },
    {
-    "filename": "deer 40.aseprite",
-    "frame": { "x": 168, "y": 480, "w": 56, "h": 60 },
+    "filename": "deer 39.aseprite",
+    "frame": { "x": 100, "y": 400, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 220
+   },
+   {
+    "filename": "deer 40.aseprite",
+    "frame": { "x": 150, "y": 400, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 300
    },
    {
     "filename": "deer 41.aseprite",
-    "frame": { "x": 0, "y": 540, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 450, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 340
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 200
    },
    {
     "filename": "deer 42.aseprite",
-    "frame": { "x": 56, "y": 540, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 450, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 300
-   },
-   {
-    "filename": "deer 43.aseprite",
-    "frame": { "x": 112, "y": 540, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 260
    },
    {
-    "filename": "deer 44.aseprite",
-    "frame": { "x": 168, "y": 540, "w": 56, "h": 60 },
+    "filename": "deer 43.aseprite",
+    "frame": { "x": 100, "y": 450, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 220
+   },
+   {
+    "filename": "deer 44.aseprite",
+    "frame": { "x": 150, "y": 450, "w": 50, "h": 50 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
     "duration": 300
    },
    {
     "filename": "deer 45.aseprite",
-    "frame": { "x": 0, "y": 600, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 500, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 380
    },
    {
     "filename": "deer 46.aseprite",
-    "frame": { "x": 56, "y": 600, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 500, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 47.aseprite",
-    "frame": { "x": 112, "y": 600, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 500, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 320
    },
    {
     "filename": "deer 48.aseprite",
-    "frame": { "x": 168, "y": 600, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 500, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 49.aseprite",
-    "frame": { "x": 0, "y": 660, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 550, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 380
    },
    {
     "filename": "deer 50.aseprite",
-    "frame": { "x": 56, "y": 660, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 550, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 51.aseprite",
-    "frame": { "x": 112, "y": 660, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 550, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 320
    },
    {
     "filename": "deer 52.aseprite",
-    "frame": { "x": 168, "y": 660, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 550, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 53.aseprite",
-    "frame": { "x": 0, "y": 720, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 600, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 380
    },
    {
     "filename": "deer 54.aseprite",
-    "frame": { "x": 56, "y": 720, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 600, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 55.aseprite",
-    "frame": { "x": 112, "y": 720, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 600, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 320
    },
    {
     "filename": "deer 56.aseprite",
-    "frame": { "x": 168, "y": 720, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 600, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 57.aseprite",
-    "frame": { "x": 0, "y": 780, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 650, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 380
    },
    {
     "filename": "deer 58.aseprite",
-    "frame": { "x": 56, "y": 780, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 650, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 59.aseprite",
-    "frame": { "x": 112, "y": 780, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 650, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 320
    },
    {
     "filename": "deer 60.aseprite",
-    "frame": { "x": 168, "y": 780, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 650, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 61.aseprite",
-    "frame": { "x": 0, "y": 840, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 700, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 380
    },
    {
     "filename": "deer 62.aseprite",
-    "frame": { "x": 56, "y": 840, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 700, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 63.aseprite",
-    "frame": { "x": 112, "y": 840, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 700, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 170
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 320
    },
    {
     "filename": "deer 64.aseprite",
-    "frame": { "x": 168, "y": 840, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 700, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 150
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 260
    },
    {
     "filename": "deer 65.aseprite",
-    "frame": { "x": 0, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 750, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 66.aseprite",
-    "frame": { "x": 56, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 750, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 67.aseprite",
-    "frame": { "x": 112, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 750, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 68.aseprite",
-    "frame": { "x": 168, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 750, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 69.aseprite",
-    "frame": { "x": 224, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 800, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 70.aseprite",
-    "frame": { "x": 280, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 800, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 71.aseprite",
-    "frame": { "x": 336, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 800, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 72.aseprite",
-    "frame": { "x": 392, "y": 900, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 800, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 73.aseprite",
-    "frame": { "x": 0, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 850, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 74.aseprite",
-    "frame": { "x": 56, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 850, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 75.aseprite",
-    "frame": { "x": 112, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 850, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 76.aseprite",
-    "frame": { "x": 168, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 850, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 77.aseprite",
-    "frame": { "x": 224, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 900, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 78.aseprite",
-    "frame": { "x": 280, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 900, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 79.aseprite",
-    "frame": { "x": 336, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 900, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 80.aseprite",
-    "frame": { "x": 392, "y": 960, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 900, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 81.aseprite",
-    "frame": { "x": 0, "y": 1020, "w": 56, "h": 60 },
+    "frame": { "x": 0, "y": 950, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 82.aseprite",
-    "frame": { "x": 56, "y": 1020, "w": 56, "h": 60 },
+    "frame": { "x": 50, "y": 950, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 83.aseprite",
-    "frame": { "x": 112, "y": 1020, "w": 56, "h": 60 },
+    "frame": { "x": 100, "y": 950, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    },
    {
     "filename": "deer 84.aseprite",
-    "frame": { "x": 168, "y": 1020, "w": 56, "h": 60 },
+    "frame": { "x": 150, "y": 950, "w": 50, "h": 50 },
     "rotated": false,
     "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 85.aseprite",
-    "frame": { "x": 224, "y": 1020, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 86.aseprite",
-    "frame": { "x": 280, "y": 1020, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 87.aseprite",
-    "frame": { "x": 336, "y": 1020, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 88.aseprite",
-    "frame": { "x": 392, "y": 1020, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 89.aseprite",
-    "frame": { "x": 0, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 90.aseprite",
-    "frame": { "x": 56, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 91.aseprite",
-    "frame": { "x": 112, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 92.aseprite",
-    "frame": { "x": 168, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 93.aseprite",
-    "frame": { "x": 224, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 94.aseprite",
-    "frame": { "x": 280, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 95.aseprite",
-    "frame": { "x": 336, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 96.aseprite",
-    "frame": { "x": 392, "y": 1080, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 97.aseprite",
-    "frame": { "x": 0, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 98.aseprite",
-    "frame": { "x": 56, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 99.aseprite",
-    "frame": { "x": 112, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 100.aseprite",
-    "frame": { "x": 168, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 101.aseprite",
-    "frame": { "x": 224, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 102.aseprite",
-    "frame": { "x": 280, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 103.aseprite",
-    "frame": { "x": 336, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
-   },
-   {
-    "filename": "deer 104.aseprite",
-    "frame": { "x": 392, "y": 1140, "w": 56, "h": 60 },
-    "rotated": false,
-    "trimmed": false,
-    "spriteSourceSize": { "x": 0, "y": 0, "w": 56, "h": 60 },
-    "sourceSize": { "w": 56, "h": 60 },
-    "duration": 65
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 50, "h": 50 },
+    "sourceSize": { "w": 50, "h": 50 },
+    "duration": 90
    }
  ],
  "meta": {
@@ -950,7 +770,7 @@
   "version": "1.x-dev",
   "image": "deer_sheet.png",
   "format": "RGBA8888",
-  "size": { "w": 448, "h": 1200 },
+  "size": { "w": 250, "h": 1000 },
   "scale": "1",
   "frameTags": [
    { "name": "death_e", "from": 0, "to": 4, "direction": "forward", "color": "#000000ff" },
@@ -958,21 +778,21 @@
    { "name": "death_ne", "from": 10, "to": 14, "direction": "forward", "color": "#000000ff" },
    { "name": "death_s", "from": 15, "to": 19, "direction": "forward", "color": "#000000ff" },
    { "name": "death_se", "from": 20, "to": 24, "direction": "forward", "color": "#000000ff" },
-   { "name": "idle_e", "from": 25, "to": 28, "direction": "forward", "color": "#000000ff" },
-   { "name": "idle_n", "from": 29, "to": 32, "direction": "forward", "color": "#000000ff" },
-   { "name": "idle_ne", "from": 33, "to": 36, "direction": "forward", "color": "#000000ff" },
-   { "name": "idle_s", "from": 37, "to": 40, "direction": "forward", "color": "#000000ff" },
-   { "name": "idle_se", "from": 41, "to": 44, "direction": "forward", "color": "#000000ff" },
-   { "name": "move_e", "from": 45, "to": 48, "direction": "forward", "color": "#000000ff" },
-   { "name": "move_n", "from": 49, "to": 52, "direction": "forward", "color": "#000000ff" },
-   { "name": "move_ne", "from": 53, "to": 56, "direction": "forward", "color": "#000000ff" },
-   { "name": "move_s", "from": 57, "to": 60, "direction": "forward", "color": "#000000ff" },
-   { "name": "move_se", "from": 61, "to": 64, "direction": "forward", "color": "#000000ff" },
-   { "name": "run_e", "from": 65, "to": 72, "direction": "forward", "color": "#000000ff" },
-   { "name": "run_n", "from": 73, "to": 80, "direction": "forward", "color": "#000000ff" },
-   { "name": "run_ne", "from": 81, "to": 88, "direction": "forward", "color": "#000000ff" },
-   { "name": "run_s", "from": 89, "to": 96, "direction": "forward", "color": "#000000ff" },
-   { "name": "run_se", "from": 97, "to": 104, "direction": "forward", "color": "#000000ff" }
+   { "name": "eat_e", "from": 25, "to": 28, "direction": "forward", "color": "#000000ff" },
+   { "name": "eat_n", "from": 29, "to": 32, "direction": "forward", "color": "#000000ff" },
+   { "name": "eat_ne", "from": 33, "to": 36, "direction": "forward", "color": "#000000ff" },
+   { "name": "eat_s", "from": 37, "to": 40, "direction": "forward", "color": "#000000ff" },
+   { "name": "eat_se", "from": 41, "to": 44, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_e", "from": 45, "to": 48, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_n", "from": 49, "to": 52, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_ne", "from": 53, "to": 56, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_s", "from": 57, "to": 60, "direction": "forward", "color": "#000000ff" },
+   { "name": "idle_se", "from": 61, "to": 64, "direction": "forward", "color": "#000000ff" },
+   { "name": "run_e", "from": 65, "to": 68, "direction": "forward", "color": "#000000ff" },
+   { "name": "run_n", "from": 69, "to": 72, "direction": "forward", "color": "#000000ff" },
+   { "name": "run_ne", "from": 73, "to": 76, "direction": "forward", "color": "#000000ff" },
+   { "name": "run_s", "from": 77, "to": 80, "direction": "forward", "color": "#000000ff" },
+   { "name": "run_se", "from": 81, "to": 84, "direction": "forward", "color": "#000000ff" }
   ]
  }
 }

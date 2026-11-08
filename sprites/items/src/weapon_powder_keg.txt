@@ -1,0 +1,17 @@
+---- 100
+............AA..
+...........Akyy.
+.....AAAAAAsskA.
+...AAGGGGGsAAAk.
+..AGGTTTTTTGUA..
+..ATTUUUUUUUbA..
+..AVYYYYYYYYZA..
+.ATUUbUUbUUbUUA.
+.ATUUbUUbUUbUbA.
+.ATUUbUZZUUbUbA.
+.ATUUbZZZZUbUbA.
+.AUUUbUUZUUbUbA.
+..ATUbUUbUUbbA..
+..AVYYYYYYYYZA..
+..AUbbbbbbbbbA..
+...AAAAAAAAAA...

@@ -1,0 +1,6 @@
+C=fff7d6b0
+E=fff7d650
+f=fff7d610
+c=fff7d6e0
+e=fff7d670
+g=fff7d61c

@@ -1,0 +1,9 @@
+W=ffffff
+L=e6d4ff
+M=b07cff
+D=7a48e0
+K=26113f
+c=8ef0ff
+A=a070ff58
+B=a070ff22
+H=b07cff30

@@ -1,0 +1,399 @@
+{ "frames": [
+   {
+    "filename": "ui_cauldron 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 1.aseprite",
+    "frame": { "x": 0, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 2.aseprite",
+    "frame": { "x": 232, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 3.aseprite",
+    "frame": { "x": 464, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 4.aseprite",
+    "frame": { "x": 696, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 5.aseprite",
+    "frame": { "x": 928, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 6.aseprite",
+    "frame": { "x": 1160, "y": 256, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 7.aseprite",
+    "frame": { "x": 0, "y": 512, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 8.aseprite",
+    "frame": { "x": 0, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_cauldron 9.aseprite",
+    "frame": { "x": 232, "y": 768, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 300
+   },
+   {
+    "filename": "ui_cauldron 10.aseprite",
+    "frame": { "x": 0, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 11.aseprite",
+    "frame": { "x": 232, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 12.aseprite",
+    "frame": { "x": 464, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 13.aseprite",
+    "frame": { "x": 696, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 14.aseprite",
+    "frame": { "x": 928, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 15.aseprite",
+    "frame": { "x": 1160, "y": 1024, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 16.aseprite",
+    "frame": { "x": 0, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cauldron 17.aseprite",
+    "frame": { "x": 232, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cauldron 18.aseprite",
+    "frame": { "x": 464, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cauldron 19.aseprite",
+    "frame": { "x": 696, "y": 1280, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_cauldron 20.aseprite",
+    "frame": { "x": 0, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 21.aseprite",
+    "frame": { "x": 232, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 22.aseprite",
+    "frame": { "x": 464, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 23.aseprite",
+    "frame": { "x": 696, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 24.aseprite",
+    "frame": { "x": 928, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 25.aseprite",
+    "frame": { "x": 1160, "y": 1536, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_cauldron 26.aseprite",
+    "frame": { "x": 0, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 27.aseprite",
+    "frame": { "x": 232, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 28.aseprite",
+    "frame": { "x": 464, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 29.aseprite",
+    "frame": { "x": 696, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 30.aseprite",
+    "frame": { "x": 928, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 31.aseprite",
+    "frame": { "x": 1160, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 32.aseprite",
+    "frame": { "x": 1392, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 33.aseprite",
+    "frame": { "x": 1624, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 34.aseprite",
+    "frame": { "x": 1856, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 35.aseprite",
+    "frame": { "x": 2088, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 36.aseprite",
+    "frame": { "x": 2320, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 37.aseprite",
+    "frame": { "x": 2552, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 38.aseprite",
+    "frame": { "x": 2784, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 39.aseprite",
+    "frame": { "x": 3016, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 40.aseprite",
+    "frame": { "x": 3248, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   },
+   {
+    "filename": "ui_cauldron 41.aseprite",
+    "frame": { "x": 3480, "y": 1792, "w": 232, "h": 256 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 232, "h": 256 },
+    "sourceSize": { "w": 232, "h": 256 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_cauldron_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 3712, "h": 2048 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "chrome", "from": 0, "to": 0, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_brewing", "from": 1, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_cold", "from": 7, "to": 7, "direction": "forward", "color": "#000000ff" },
+   { "name": "demo_done", "from": 8, "to": 9, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_brew", "from": 10, "to": 15, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_embers", "from": 16, "to": 19, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_fire", "from": 20, "to": 25, "direction": "forward", "color": "#000000ff" },
+   { "name": "fx_tube", "from": 26, "to": 41, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

@@ -7,6 +7,8 @@ if (-not $aseprite) { throw 'Aseprite not found: set $env:ASEPRITE to the full p
 function ase { Start-Process $aseprite -ArgumentList ($args | ForEach-Object { "`"$_`"" }) -Wait -NoNewWindow }
 $root = Split-Path $PSScriptRoot
 foreach ($dir in Get-ChildItem "$root\sprites" -Directory -Filter $Sprite) {
+  # folders without src are not sprites (a generator that writes several, like ui_stations, or hand-made files): leave them alone
+  if (-not (Test-Path "$($dir.FullName)\src")) { continue }
   $name = $dir.Name
   $file = "$($dir.FullName)\$name.aseprite"
   $out = "$($dir.FullName)\export"

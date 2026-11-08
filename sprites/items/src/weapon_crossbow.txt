@@ -1,0 +1,17 @@
+---- 100
+................
+...AAAAAAA......
+..AVYYYYYYAA....
+...AAAAAAYYVA...
+.........ATWZA..
+........ATGZVYA.
+..s....ATGUAYZA.
+...s..ATGUA.AYA.
+....ssAGUA..AYA.
+.....AsUA...AVYA
+....AGsVA...AVZA
+..AAGUVsA...AVZA
+.AGGUAAAs...AYA.
+AGTUA....s..AZA.
+ATUA.........A..
+.AA.............

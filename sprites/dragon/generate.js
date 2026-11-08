@@ -1,11 +1,14 @@
 // Dragon: huge red boss, about 350 px from tail to nose (11 tiles of 32 px) and 220 px to the wing tips; the player is 18 px tall.
 // Canvas 520x408 for every frame, pivot (218, 262) on the ground under the chest. W, SW, NW: flip around the pivot.
 // Built in 3D like sprites/ogre, at a size where the balls are ray-traced instead of splatted: spine, neck, tail and legs are
-// tubes of ellipsoids with a frame (T along, S side, U dorsal), so the hide knows where it is on the body: scale rows, belly
-// plates and spikes stick to it. Wings are ruled patches between the finger bones. Each direction projects the same model
-// with the terrain's 2:1 camera and a fixed top-left light in screen space, with hard cast shadows from a light depth map.
+// tubes of ellipsoids with a frame (T along, S side, U dorsal), so the hide knows where it is on the body: belly plates,
+// spikes and the few scales hinted on the back stick to it; shaded in clean bands like the game's hand-drawn props.
+// Wings are ruled patches between the finger bones. Each direction projects the same model with the terrain's 2:1 camera
+// and a fixed top-left light in screen space, with hard cast shadows from a light depth map.
 // Fire, smoke, dust and claw trails go on the "fx" layer, already cut by what stands in front of them.
-// Anims: idle, sleep, move, jump, attack (claw), bite, fire, death. Run: node sprites/dragon/generate.js [anim | anim_dir | DIR ...]
+// Anims: idle, sleep, move, jump, attack (claw), bite, fire, death; frame counts and the timed frames of attack, bite, fire and
+// jump are a_game's DragonTuning, keep them. Run: node sprites/dragon/generate.js [anim | anim_dir | DIR ...]
+// (PREVIEW=<folder> writes PNG frames there instead of src/*.txt)
 const { Canvas, writeAnim, writePalette, hash } = require('../../tools/pixgen');
 const DIR = __dirname;
 const W = 520, H = 408, OX = 218, GY = 262; // the pivot is off-centre: the fire needs more room in front than the tail behind
@@ -14,7 +17,7 @@ writePalette(DIR, {
   // hide: highlight / light / mid / shadow / deep, outline (hue slides from coral to plum)
   A: 'f47a4e', B: 'd8402f', C: 'a92334', D: '751b3b', E: '4b1639', O: '1f0b24',
   // belly plates
-  G: 'fbe4ab', g: 'edbb6b', h: 'c98743', i: '8c5033', J: '5a2c31',
+  G: 'fbe4ab', g: 'edbb6b', h: 'c98743', i: '91473a', J: '5c2334',
   // horns, claws, teeth
   T: 'fff4d9', t: 'e2caa0', u: 'ad8e6c', v: '705554', V: '45303f',
   // wing membrane
@@ -80,7 +83,7 @@ function tube(S, ctrl, mat, group, o = {}) {
     const a = fine[Math.max(0, i - 1)], b = fine[Math.min(fine.length - 1, i + 1)], T = norm([b[0] - a[0], b[1] - a[1], b[2] - a[2]]);
     side = norm(sub(side, mul(T, dot(side, T))));
     out.push(ell(S, [f[0], f[1], f[2]], [T, side, cross(T, side)], [Math.min(f[3], f[4]), f[3], f[4]], mat, group,
-      { q, rowH, cols: o.cols || f[5] || 12, belly: o.belly, t: lens[i] / total, shift: o.shift || 0, glow: o.glow }));
+      { q, rowH, len: lens[i], cols: o.cols || f[5] || 12, belly: o.belly, scaleTo: o.scaleTo, t: lens[i] / total, shift: o.shift || 0, glow: o.glow }));
   }
   return out;
 }
@@ -97,7 +100,9 @@ function patch(S, A, B, o) {
   for (let i = 0; i <= nw; i++) {
     const w = i / nw, tmax = 1 - bow * 4 * w * (1 - w);
     for (let j = 0; j <= nt; j++) {
-      const t = j / nt * tmax, P = pos(t, w), n = norm(cross(sub(pos(t + 0.015, w), P), sub(pos(t, Math.min(1, w + 0.015)), P)));
+      const t = j / nt * tmax, P = pos(t, w);
+      let n = norm(cross(sub(pos(t + 0.015, w), P), sub(pos(t, Math.min(1, w + 0.015)), P)));
+      if (o.floor !== undefined && P[2] < o.floor) { P[2] = o.floor; n = [0, 0, Math.sign(n[2]) || 1]; }
       S.samples.push(P[0], P[1], P[2], n[0], n[1], n[2], w, t / tmax, meta);
     }
   }
@@ -134,20 +139,24 @@ const WING = {
   down: { elbow: [-8, 46, 6], wrist: [12, 96, -12], f: [[[12, 148, -34], [4, 190, -72]], [[-14, 138, -44], [-36, 168, -74]], [[-36, 108, -40], [-70, 122, -60]], [[-44, 70, -24], [-78, 78, -36]]], root: [-80, 8, -6] },
   cloak: { elbow: [-6, 40, 38], wrist: [24, 78, 78], f: [[[10, 112, 104], [-24, 140, 104]], [[-14, 108, 80], [-60, 130, 62]], [[-30, 88, 50], [-82, 104, 18]], [[-34, 60, 30], [-76, 62, -4]]], root: [-80, 8, -6] },
   droop: { elbow: [-14, 36, -6], wrist: [0, 74, -24], f: [[[-6, 118, -30], [-20, 168, -32]], [[-30, 110, -32], [-60, 146, -32]], [[-50, 84, -32], [-92, 104, -32]], [[-50, 54, -30], [-86, 62, -30]]], root: [-76, 10, -22] },
+  // raised and open, for balance when it rears or lands
+  flare: { elbow: [-14, 40, 40], wrist: [-6, 78, 80], f: [[[-14, 114, 98], [-38, 140, 98]], [[-42, 112, 80], [-82, 138, 70]], [[-56, 94, 52], [-104, 112, 30]], [[-50, 64, 28], [-92, 68, 2]]], root: [-80, 8, -6] },
+  // dead: folded and slumped down the flank, the finger tips on the ground beside the body (the ground clamp flattens what reaches it)
+  dead: { elbow: [-14, 30, -4], wrist: [-2, 50, -24], f: [[[-40, 70, -44], [-96, 84, -60]], [[-46, 66, -48], [-106, 76, -60]], [[-44, 58, -46], [-100, 64, -58]], [[-38, 48, -40], [-86, 52, -52]]], root: [-76, 10, -26] },
 };
 
 // The pose fields a frame can leave out
 const POSE = {
-  dz: 0, hip: [-44, 56], chest: [26, 62], breath: 0, neck: NECK.regal,
+  dz: 0, hip: [-44, 56], chest: [26, 62], bend: [0, 0], breath: 0, neck: NECK.regal,
   head: { pitch: 8, yaw: 0, roll: 0, open: 0 }, tail: { lift: 0, sway: 0, ph: 0, curl: 40 }, feet: STAND, wings: [WING.rest, WING.rest],
 };
 
 // A leg: mass at the hip, two-bone IK to the ankle, third bone to the paw, toes and claws. f = { u, v, z, a (ankle tilt), tip (toe pitch), spread }
-function leg(S, key, p, hipP, far) {
+function leg(S, key, p, hipP, far, gv = 0) {
   const front = key[0] === 'f', side = key[1] === 'l' ? -1 : 1, shift = far ? 1 : 0, g = `leg${key}`;
   const f = { z: 0, a: front ? -10 : -34, tip: 0, spread: 1, ...p.feet[key] };
   const [upper, lower, cannon] = front ? [31, 28, 15] : [32, 30, 22];
-  const hip = [hipP[0], side * 19, hipP[1]], foot = [f.u, f.v, f.z + 6];
+  const hip = [hipP[0], side * 19 + gv, hipP[1]], foot = [f.u, f.v, f.z + 6];
   const ank = [foot[0] + cannon * Math.sin(rad(f.a)), lerp(foot[1], hip[1], 0.1), foot[2] + cannon * Math.cos(rad(f.a))];
   let dx = ank[0] - hip[0], dh = ank[2] - hip[2], d = Math.hypot(dx, dh);
   const max = upper + lower - 0.01;
@@ -160,19 +169,19 @@ function leg(S, key, p, hipP, far) {
   const along = (upper * upper + d * d - lower * lower) / (2 * d), h = Math.sqrt(Math.max(0, upper * upper - along * along)), s = front ? -1 : 1;
   const knee = [hip[0] + dx / d * along - dh / d * h * s, lerp(hip[1], ank[1], 0.5) + side * 7, hip[2] + dh / d * along + dx / d * h * s];
   // muscle over the joint
-  if (front) ell(S, [hip[0] + 3, hip[1] + side * 2, hip[2] + 2], [[0, 0, 1], [0, 1, 0], [-1, 0, 0]], [24, 9.5, 16], 'hide', g, { q: 0, rowH: 5, cols: 18, shift });
-  else ell(S, [hip[0] + 1, hip[1] + side * 2, hip[2] - 6], [[0, 0, 1], [0, 1, 0], [-1, 0, 0]], [23, 10.5, 20], 'hide', g, { q: 0, rowH: 5.5, cols: 20, shift });
-  const rr = front ? [12.5, 9.5, 7.8, 7.2] : [14.5, 10, 7, 7];
-  tube(S, [[...hip, rr[0], rr[0]], [...knee, rr[1], rr[1]], [...ank, rr[2], rr[2]], [...foot, rr[3], rr[3]]], 'hide', g, { cols: 13, shift });
+  if (front) ell(S, [hip[0] + 3, hip[1] + side * 2, hip[2] + 2], [[0, 0, 1], [0, 1, 0], [-1, 0, 0]], [26, 11.5, 18], 'hide', g, { q: 0, rowH: 5, cols: 18, shift, scaleTo: 0 });
+  else ell(S, [hip[0] + 1, hip[1] + side * 2, hip[2] - 6], [[0, 0, 1], [0, 1, 0], [-1, 0, 0]], [27, 13, 23], 'hide', g, { q: 0, rowH: 5.5, cols: 20, shift, scaleTo: 0 });
+  const rr = front ? [14.5, 11, 8.6, 8] : [17, 11.5, 8.4, 8];
+  tube(S, [[...hip, rr[0], rr[0]], [...knee, rr[1], rr[1]], [...ank, rr[2], rr[2]], [...foot, rr[3], rr[3]]], 'hide', g, { cols: 13, shift, scaleTo: 0 });
   // paw
   const tip = rad(f.tip), c0 = Math.cos(tip), s0 = Math.sin(tip), paw = [foot[0] + 3, foot[1], foot[2] - 0.5];
   const toeAt = (du, dv, l, dz) => [paw[0] + du * l * c0, paw[1] + dv * l, paw[2] + dz - l * s0];
-  ell(S, paw, AXES, [10.5, 9.5, 6], 'hide', g, { q: 0, rowH: 3, cols: 12, shift });
+  ell(S, paw, AXES, [12, 11, 6.5], 'hide', g, { q: 0, rowH: 3, cols: 12, shift, scaleTo: 0 });
   for (const yaw of [-34, 0, 34]) {
     const y = rad(yaw * f.spread), du = Math.cos(y), dv = Math.sin(y);
     const a = toeAt(du, dv, 6, -2), b = toeAt(du, dv, 14, -3.2), c = toeAt(du, dv, 20, -4.6), e = toeAt(du, dv, 25, -6.2);
-    tube(S, [[...a, 4.2, 3.6], [...b, 3.4, 2.8]], 'skin', g, { shift });
-    tube(S, [[...b, 2.8, 2.6], [...c, 2, 1.7], [...e, 0.45, 0.45]], 'horn', `claw${key}`);
+    tube(S, [[...a, 4.8, 4.2], [...b, 4, 3.4]], 'skin', g, { shift });
+    tube(S, [[...b, 3.2, 3], [...c, 2.3, 2], [...e, 0.5, 0.5]], 'horn', `claw${key}`);
   }
 }
 
@@ -180,37 +189,37 @@ function leg(S, key, p, hipP, far) {
 function buildDragon(p0, dir) {
   const p = { ...POSE, ...p0 }, S = newScene(), ry = DIRS[dir][0], dz = p.dz, hd = { ...POSE.head, ...p0.head }, tl = { ...POSE.tail, ...p0.tail };
   const hip = [p.hip[0], p.hip[1] + dz], chest = [p.chest[0], p.chest[1] + dz], mid = [(hip[0] + chest[0]) / 2 + 1, (hip[1] + chest[1]) / 2 - 2];
-  const b = p.breath, grounded = dz < 2;
+  const b = p.breath, grounded = dz < 2, [hv, cv] = p.bend;
 
-  // spine: tail tip to the head
+  // spine: tail tip to the head. The tail's waves run from the root to the tip (sway sideways, wave up and down).
   const ctrl = [];
   const tailPts = tl.path || TAIL.map(([du, dh, r], i) => {
-    const t = (i + 1) / TAIL.length, v = tl.curl * t * t + tl.sway * Math.sin(tl.ph + t * 2.6) * t;
-    let z = hip[1] + dh + tl.lift * t;
+    const t = (i + 1) / TAIL.length, v = hv * (1 - t) + tl.curl * t * t + tl.sway * Math.sin(tl.ph - t * 2.6) * t;
+    let z = hip[1] + dh + tl.lift * t + (tl.wave || 0) * Math.sin((tl.wph ?? tl.ph) - t * 2.2) * t * t;
     if (grounded) z = Math.max(z, r + 0.6);
     return [hip[0] + du, v, z, r, r, t > 0.45 ? 10 : 14];
   });
   for (let i = tailPts.length - 1; i >= 0; i--) ctrl.push(tailPts[i]);
-  ctrl.push([hip[0], 0, hip[1], 20.5, 23.5, 22]);
-  ctrl.push([mid[0], 0, mid[1], 24 + b * 1.4, 27 + b * 1.6, 24]);
-  ctrl.push([chest[0], 0, chest[1], 24 + b, 28.5 + b, 24]);
-  const rn = [[19, 21], [15.5, 16.5], [13, 13.5], [11.5, 11.8], [10.2, 10.4]];
-  const neckPts = p.neck.map(([u, h, v], i) => [chest[0] + u, v || 0, chest[1] + h, ...(rn[i] || [8.6, 9]), i < 2 ? 18 : 14]);
+  ctrl.push([hip[0], hv, hip[1], 20.5, 23.5, 22]);
+  ctrl.push([mid[0], (hv + cv) / 2, mid[1], 24 + b * 1.4, 27 + b * 1.6, 24]);
+  ctrl.push([chest[0], cv, chest[1], 24 + b, 28.5 + b, 24]);
+  const rn = [[21, 23.5], [17.5, 19], [14.6, 15.4], [12.6, 13.2], [11.2, 11.6]];
+  const neckPts = p.neck.map(([u, h, v], i) => [chest[0] + u, (v || 0) + cv * (1 - 0.8 * i / 5), chest[1] + h, ...(rn[i] || [8.6, 9]), i < 2 ? 18 : 14]);
   neckPts.forEach(q => ctrl.push(q));
   const head = neckPts[5].slice(0, 3);
-  const spine = tube(S, ctrl, 'hide', 'spine', { belly: 1.95, glow: hd.glow || 0 });
+  const spine = tube(S, ctrl, 'hide', 'spine', { belly: 1.72, glow: hd.glow || 0 });
   spikes(S, spine);
   tailSpade(S, tailPts);
 
   // legs: shoulders hang off the chest, hips off the hip
   const far = side => ry * side < -0.1, fHip = [chest[0] + 8, chest[1] + 4], rHip = [hip[0] - 4, hip[1] + 2];
-  leg(S, 'fl', p, fHip, far(-1));
-  leg(S, 'fr', p, fHip, far(1));
-  leg(S, 'rl', p, rHip, far(-1));
-  leg(S, 'rr', p, rHip, far(1));
+  leg(S, 'fl', p, fHip, far(-1), cv);
+  leg(S, 'fr', p, fHip, far(1), cv);
+  leg(S, 'rl', p, rHip, far(-1), hv);
+  leg(S, 'rr', p, rHip, far(1), hv);
 
-  wing(S, -1, p.wings[0], chest, far(-1));
-  wing(S, 1, p.wings[1], chest, far(1));
+  wing(S, -1, p.wings[0], chest, far(-1), cv);
+  wing(S, 1, p.wings[1], chest, far(1), cv);
   buildHead(S, head, hd);
   return S;
 }
@@ -243,9 +252,9 @@ function tailSpade(S, tailPts) {
 }
 
 // Bat wing: arm, thumb claw, 4 fingers, and membranes between them with a scalloped trailing edge.
-function wing(S, side, w, chest, far) {
-  const shift = far ? 1 : 0, g = `wing${side}`, sh = [chest[0] + 2, side * 15, chest[1] + 24];
-  const P = q => add(sh, [q[0], side * q[1], q[2]]);
+function wing(S, side, w, chest, far, cv = 0) {
+  const shift = far ? 1 : 0, g = `wing${side}`, sh = [chest[0] + 2, side * 15 + cv, chest[1] + 24];
+  const P = q => { const r = add(sh, [q[0], side * q[1], q[2]]); r[2] = Math.max(r[2], 2.5); return r; };
   const elbow = P(w.elbow), wrist = P(w.wrist), root = P(w.root);
   const line = (a, b) => t => mix(a, b, t);
   const curve = (a, m, b) => t => { const u = 1 - t; return [u * u * a[0] + 2 * u * t * m[0] + t * t * b[0], u * u * a[1] + 2 * u * t * m[1] + t * t * b[1], u * u * a[2] + 2 * u * t * m[2] + t * t * b[2]]; };
@@ -261,14 +270,14 @@ function wing(S, side, w, chest, far) {
   // thumb claw, on top of the wrist
   tube(S, [[...wrist, 3, 3], [...add(wrist, [7, side * 2, 7]), 2.2, 2.2], [...add(wrist, [15, side * 3, 7]), 0.4, 0.4]], 'horn', `claw${g}`);
   // membranes: front of the arm, between the fingers, finger 4 to the flank, flank to the shoulder
-  const mem = { mat: 'wing', group: `mem${side}`, shift };
+  const mem = { mat: 'wing', group: `mem${side}`, shift, floor: 1.2 };
   patch(S, line(elbow, wrist), line(elbow, sh), { ...mem, bow: 0.32, sag: 1.5 });
   for (let i = 0; i < 3; i++) patch(S, F[i], F[i + 1], { ...mem, bow: 0.13, sag: 3.5 });
   patch(S, F[3], line(elbow, root), { ...mem, bow: 0.16, sag: 3 });
   patch(S, line(sh, root), line(elbow, root), { ...mem, sag: 1 });
 }
 
-const HEAD_K = 1.3;
+const HEAD_K = 1.42;
 function buildHead(S, C, h) {
   const py = rad(h.pitch), yw = rad(h.yaw), rl = rad(h.roll || 0);
   // frame: a along the snout, b to its right, c up
@@ -380,17 +389,18 @@ function rasterize(S, M, ox, oy, w, h, keep) {
 }
 
 const level = s => s > 0.8 ? 0 : s > 0.52 ? 1 : s > 0.1 ? 2 : s > -0.32 ? 3 : 4;
+// hide: a thin highlight on the top, then wide light, mid and shadow bands
+const bands = s => s > 0.84 ? 0 : s > 0.46 ? 1 : s > 0.02 ? 2 : s > -0.42 ? 3 : 4;
 const pickRamp = (ramp, i) => ramp[Math.max(0, Math.min(ramp.length - 1, i))];
 
-// Hide: rows of overlapping scales; the whole scale takes the light of its centre, its tip edge is a step darker.
-// Toward the belly (theta past pr.belly) it turns into plates, which light up from the chest to the jaw while it breathes in.
+// Hide: smooth bands with a few scales hinted (below). Toward the belly (theta past pr.belly) it turns into plates, which light up from the chest to the jaw while it breathes in.
 function hidePixel(pr, q, nc, shadow) {
   const r = pr.r, theta = Math.atan2(q[1], q[2]), a = Math.abs(theta), rowf = pr.q + q[0] * r[0] / pr.rowH, light = dot(nc, LIGHT);
   if (pr.belly && a > pr.belly) {
     const plate = rowf * 0.5, f = plate - Math.floor(plate), platePx = pr.rowH * 2;
     let i = level(light + 0.28) + shadow;
     if (a - pr.belly < 0.1) return 'E';
-    if (f < 1.1 / platePx) i += 2;
+    if (f < 1.1 / platePx) i += i >= 3 ? 1 : 2;
     else if (f > 1 - 1.6 / platePx && i > 0) i -= 1;
     if (pr.glow) {
       const g = pr.glow * Math.min(1, Math.max(0, (pr.t - 0.5) / 0.3));
@@ -398,16 +408,15 @@ function hidePixel(pr, q, nc, shadow) {
     }
     return pickRamp(RAMP.belly, i);
   }
-  const N = pr.cols, wpx = 2 * Math.PI * (r[1] + r[2]) / 2 / N, row = Math.floor(rowf), fy = rowf - row;
-  const off = row & 1 ? 0.5 : 0, colf = theta / (2 * Math.PI) * N + off, col = Math.floor(colf), fx = colf - col - 0.5, curve = 0.62 * 4 * fx * fx;
-  let thetaC;
-  if (fy < curve) { const off2 = (row - 1) & 1 ? 0.5 : 0; thetaC = (Math.floor(theta / (2 * Math.PI) * N + off2) + 0.5 - off2) / N * 2 * Math.PI; }
-  else thetaC = (col + 0.5 - off) / N * 2 * Math.PI;
-  const ct = Math.cos(thetaC), st = Math.sin(thetaC), e1 = pr.cam.e[1], e2 = pr.cam.e[2];
-  const sc = (ct * e2[0] + st * e1[0]) * LIGHT[0] + (ct * e2[1] + st * e1[1]) * LIGHT[1] + (ct * e2[2] + st * e1[2]) * LIGHT[2];
-  // mostly the scale's light, a bit of the true surface so ellipsoid ends stay round
-  let i = level(sc * 0.6 + light * 0.4);
-  if (Math.abs(fy - curve) < 1 / pr.rowH && nc[2] > 0.32 && wpx >= 3.4 && pr.rowH >= 2.4) i += 1;
+  // clean light, mid and shadow bands from the true surface, like the game's hand-shaded props; big scales only hinted on
+  // the back and the upper flank (not on the legs): a short dark arc under each, a light fleck above it in the lit band
+  let i = bands(light);
+  const SH = 6.5, SW = 9, rr = (r[1] + r[2]) / 2, rowS = ((pr.len || 0) + q[0] * r[0]) / SH, rS = Math.floor(rowS), fyS = rowS - rS;
+  const colS = theta * rr / SW + (rS & 1 ? 0.5 : 0), fxS = colS - Math.floor(colS) - 0.5, cv = 2 * fxS * fxS;
+  if (nc[2] > 0.25 && rr > 6 && a < (pr.scaleTo ?? 1.25)) {
+    if ((i === 1 || i === 2) && fyS >= cv && fyS < cv + 1 / SH && Math.abs(fxS) < 0.4) i += 1;
+    else if (i === 1 && fyS >= cv + 1 / SH && fyS < cv + 2 / SH && Math.abs(fxS) < 0.16) i -= 1;
+  }
   return pickRamp(RAMP.body, i + shadow + (pr.shift || 0));
 }
 
@@ -436,7 +445,7 @@ function renderFrame(dir, pose, ms) {
         let idx = light > 0.5 ? 0 : light > 0.2 ? 1 : light > -0.1 ? 2 : 3;
         if (Math.abs(s[i + 6] - 0.5) < 0.02 && s[i + 7] > 0.15) idx += 1; // a vein down each panel
         k = pickRamp(RAMP.wing, idx + occl + meta.shift);
-      } else if (meta.mat === 'fin') k = pickRamp(RAMP.body, level(light) + occl);
+      } else if (meta.mat === 'fin') k = pickRamp(RAMP.body, bands(light) + occl);
       else k = 'r';
     } else {
       const pr = S.prims[id], cm = pr.cam, r = pr.r, dx = x + 0.5 - cm.cx, dy = y + 0.5 - cm.cy, dd = d - cm.cd;
@@ -445,7 +454,7 @@ function renderFrame(dir, pose, ms) {
       g = pr.group;
       switch (pr.mat) {
         case 'hide': k = hidePixel(pr, q, nc, occl); break;
-        case 'skin': k = pickRamp(RAMP.body, level(light) + occl + (pr.shift || 0)); break;
+        case 'skin': k = pickRamp(RAMP.body, bands(light) + occl + (pr.shift || 0)); break;
         case 'jawskin': k = pickRamp(RAMP.body, level(light + 0.34)); break; // faces down, would be a black strip with no reflected light
         case 'horn': { const ring = (pr.t * 7) % 1 < 0.14 && pr.t < 0.7 && r[1] > 1.4; k = pickRamp(RAMP.horn, level(light + 0.42) + (ring ? 1 : 0) + occl); break; }
         case 'tooth': k = pickRamp(RAMP.horn, Math.min(2, level(light + 0.5))); break;
@@ -524,7 +533,7 @@ function smoke(fx, S, amount, ph) {
 // The fire stream, a field of overlapping blobs from the mouth: hot and thin at the mouth, wide and red further out. When it
 // reaches the ground it spreads along it. f: len 0..1, ph flicker frame, gap 0..1 (the part next to the mouth has burned out).
 function drawFire(fx, S, view, f) {
-  const field = new Float32Array(W * H), M = S.mouth, D = S.forward, Lmax = 108, L = Lmax * f.len, sp = 8, ground = 3, side = norm(cross(D, [0, 0, 1]));
+  const field = new Float32Array(W * H), M = S.mouth, D = S.forward, Lmax = 104, L = Lmax * f.len, sp = 8, ground = 3, side = norm(cross(D, [0, 0, 1]));
   for (let i = 0; i * sp < L + sp; i++) {
     const t = Math.min(L, (i + (f.ph % 3) / 3) * sp);
     if (f.gap && t < f.gap * L) continue;
@@ -599,112 +608,162 @@ function renderFx(pose, S, cam, view) {
 
 const mixW = (a, b, t) => ({ elbow: mix(a.elbow, b.elbow, t), wrist: mix(a.wrist, b.wrist, t), root: mix(a.root, b.root, t), f: a.f.map((q, i) => [mix(q[0], b.f[i][0], t), mix(q[1], b.f[i][1], t)]) });
 const mixN = (a, b, t) => a.map((q, i) => q.map((v, m) => lerp(v, b[i][m] ?? 0, t)));
-const wings = w => [w, w];
-// head and upper neck shifted, the base stays
-const bump = (n, du, dh) => n.map(([u, h, v], i) => { const k = i / (n.length - 1); return v === undefined ? [u + du * k, h + dh * k] : [u + du * k, h + dh * k, v]; });
+const wings = (w, near) => [w, near || w];
+// head and upper neck shifted (dv: sideways, more toward the head), the base stays
+const bump = (n, du, dh, dv = 0) => n.map(([u, h, v], i) => { const k = i / (n.length - 1); return [u + du * k, h + dh * k, (v || 0) + dv * k * k]; });
 const body = (hu, hz, cu, cz) => ({ hip: [-44 + hu, 56 + hz], chest: [26 + cu, 62 + cz] });
 const foot = (u, v, z = 0, x = {}) => ({ u, v, z, ...x });
+const smooth = t => t * t * (3 - 2 * t);
 const N_ = NECK, W_ = WING;
+const TAU = 2 * Math.PI;
 
-const REST_UP = mixW(W_.rest, W_.high, 0.09);
+// Idle: slow breath. The chest rises first, the neck follows a frame later, the head and the wings a frame after that;
+// smoke curls out of the nostrils on the way out. The tail's wave runs from the root to the tip.
+const REST_UP = mixW(W_.rest, W_.high, 0.12);
 const IDLE = Array.from({ length: 6 }, (_, i) => {
-  const ph = i / 6 * 2 * Math.PI, b = (1 - Math.cos(ph)) / 2;
-  return [{ ...body(0, b * 0.8, 0, b * 2), breath: b, neck: bump(N_.regal, Math.sin(ph) * 0.8, b * 3), head: { pitch: 8 - b * 2.5 }, tail: { sway: 7, ph }, wings: wings(mixW(W_.rest, REST_UP, b)),
-    fx: i >= 3 ? [{ smoke: i === 4 ? 1 : 0.8, ph: i - 3 }] : undefined }, 240];
+  const ph = i / 6 * TAU, br = k => (1 - Math.cos(ph - k)) / 2, b = br(0), b1 = br(TAU / 6), b2 = br(TAU / 3);
+  return [{ ...body(0, b * 1, 0, b * 3), breath: b * 1.2, neck: bump(N_.regal, Math.sin(ph - TAU / 6) * 1.6, b1 * 4.6), head: { pitch: 8 - (b2 - b1) * 4 - b1 * 1.5 },
+    tail: { sway: 10, ph, curl: 40, wave: 7, wph: ph + 1.2 }, wings: wings(mixW(W_.rest, REST_UP, b2 * 1.3)),
+    fx: i >= 3 && i <= 5 ? [{ smoke: [0.6, 1, 0.8][i - 3], ph: i - 3 }] : undefined }, 280];
 });
 
-const SLEEP_TAIL = [[-62, 4, 23, 18, 18, 14], [-74, 12, 18, 14.5, 14.5, 14], [-84, 26, 13.5, 11, 11, 14], [-84, 44, 10.5, 8, 8, 10], [-68, 60, 8.2, 5.6, 5.6, 10], [-48, 68, 6.8, 3.6, 3.6, 10], [-30, 70, 6, 1.8, 1.8, 10]];
+// Sleep: curled up on the ground, a long breath, smoke on the way out, the tail tip twitching.
+const SLEEP_TAIL = k => [[-62, 4, 23, 18, 18, 14], [-74, 12, 18, 14.5, 14.5, 14], [-84, 26, 13.5, 11, 11, 14], [-84, 44, 10.5, 8, 8, 10], [-68, 60, 8.2, 5.6, 5.6, 10], [-48, 68 + k, 6.8, 3.6, 3.6, 10], [-30 - k, 70 + k * 2, 6 + k * 1.5, 1.8, 1.8, 10]];
 const SLEEP_FEET = { fl: foot(56, -28), fr: foot(60, 26), rl: foot(-16, -38), rr: foot(-10, 38) };
 const SLEEP = Array.from({ length: 4 }, (_, i) => {
-  const ph = i / 4 * 2 * Math.PI, b = (1 - Math.cos(ph)) / 2;
-  return [{ ...body(0, -26 + b * 0.8, 0, -30 + b * 1.4), breath: b * 1.2, neck: N_.sleep, head: { pitch: 6, yaw: 142, shut: true }, tail: { path: SLEEP_TAIL }, feet: SLEEP_FEET,
-    wings: wings(mixW(W_.fold, REST_UP, b * 0.05)), fx: i === 1 || i === 2 ? [{ smoke: i === 2 ? 0.8 : 0.5, ph: i }] : undefined }, 520];
+  const ph = i / 4 * TAU, b = (1 - Math.cos(ph)) / 2, bl = (1 - Math.cos(ph - TAU / 4)) / 2;
+  return [{ ...body(0, -26 + b * 0.8, 0, -30 + b * 1.6), breath: b * 1.2, neck: bump(N_.sleep, 0, bl * 0.8), head: { pitch: 6, yaw: 142, shut: true }, tail: { path: SLEEP_TAIL([0, 1.5, 3, 1.5][i]) }, feet: SLEEP_FEET,
+    wings: wings(mixW(W_.fold, REST_UP, 0.04 + bl * 0.05)), fx: i === 2 || i === 3 ? [{ smoke: i === 3 ? 0.8 : 0.5, ph: i - 1 }] : undefined }, 560];
 });
 
-// One leg's stride: slides back while it carries the weight, then lifts and swings forward.
-function stride(home, ph, reach, lift) {
+// Walk: lateral-sequence gait (hind left, fore left, hind right, fore right), each paw on the ground 68% of the cycle.
+// The planted paws slide back at the game's chase speed (2.4 cells/s, 22.6 px a cell: 54 px/s over 8 x 130 ms), so they
+// stay put on the ground. Each girdle rises over the leg it stands on and leans toward it, which bends the spine into a
+// travelling S; the tail swings with the hips a beat late, the head stays steady, the folded wings bounce after the chest.
+const DUTY = 0.68;
+function stride(home, ph, reach, lift, front) {
   ph = ((ph % 1) + 1) % 1;
-  const duty = 0.68;
-  if (ph < duty) return { ...home, u: home.u + reach * (1 - 2 * ph / duty), z: 0, tip: 0 };
-  const s = (ph - duty) / (1 - duty), e = s * s * (3 - 2 * s);
-  return { ...home, u: home.u - reach + 2 * reach * e, z: lift * Math.sin(Math.PI * s), tip: 26 * Math.sin(Math.PI * s) };
+  const a0 = home.a ?? (front ? -10 : -34);
+  if (ph < DUTY) { // planted: slides back at a constant speed, the heel lifts near the end
+    const k = Math.max(0, (ph / DUTY - 0.62) / 0.38);
+    return { ...home, u: home.u + reach * (1 - 2 * ph / DUTY), z: 0, tip: -6 * k, a: a0 + (front ? 30 : 22) * k * k };
+  }
+  const s = (ph - DUTY) / (1 - DUTY), e = smooth(s), up = Math.sin(Math.PI * s);
+  return { ...home, u: home.u - reach + 2 * reach * e, z: lift * up, tip: 34 * up, a: a0 + (front ? 52 : 30) * up };
 }
 const WALK_LEGS = { rl: 0, fl: 0.25, rr: 0.5, fr: 0.75 };
+const MOVE_MS = 130, REACH = 54 * DUTY * 8 * MOVE_MS / 1000 / 2;
 const MOVE = Array.from({ length: 8 }, (_, i) => {
-  const t = i / 8, ph = t * 2 * Math.PI, feet = {};
-  for (const [k, off] of Object.entries(WALK_LEGS)) feet[k] = stride(STAND[k], t - off, 22, 13);
-  return [{ ...body(Math.sin(ph) * 1.5, Math.sin(ph * 2 + 1.8) * 1.6, Math.sin(ph) * 1.5, Math.sin(ph * 2 + 0.6) * 1.6), neck: bump(N_.prowl, 0, -Math.sin(ph * 2 + 0.6) * 1.8), head: { pitch: 6 + Math.sin(ph * 2) * 1.5 }, feet,
-    tail: { sway: 16, ph, lift: 8, curl: 18 }, wings: wings(mixW(W_.fold, W_.rest, 0.16 + Math.sin(ph * 2) * 0.05)) }, 130];
+  const t = i / 8, feet = {};
+  for (const [k, off] of Object.entries(WALK_LEGS)) feet[k] = stride(STAND[k], t - off, REACH, 14, k[0] === 'f');
+  // each girdle is highest when one of its legs is at mid-stance: hind at t = 0.34 and 0.84, fore at 0.09 and 0.59
+  const hz = Math.cos(2 * TAU * (t - 0.34)), cz = Math.cos(2 * TAU * (t - 0.09)), czLate = Math.cos(2 * TAU * (t - 0.09 - 1 / 8));
+  const hv = -4 * Math.cos(TAU * (t - 0.34)), cv = -4 * Math.cos(TAU * (t - 0.59));
+  return [{ ...body(Math.sin(TAU * t) * 1.2, hz * 1.6, Math.sin(TAU * t + 0.8) * 1.2, cz * 1.8), bend: [hv, cv],
+    neck: bump(N_.prowl, 0, -czLate * 1.4, -cv * 0.6), head: { pitch: 6 + czLate * 1.2, yaw: cv * 0.6 }, feet,
+    tail: { sway: 15, ph: TAU * (t - 0.34) - Math.PI / 2 - 0.9, lift: 0, curl: 26, wave: 3, wph: 2 * TAU * (t - 0.34) - 1 },
+    wings: wings(mixW(W_.fold, W_.rest, 0.18 - czLate * 0.06)) }, MOVE_MS];
 });
 
-// Jump: crouch with the wings cocked, push off with the hind legs on the downstroke, legs tucked at the top, fore legs reach
-// for the ground, heavy landing. The height is in the frames; the ground travel between frames 2 and 5 is the engine's.
+// Jump: crouch with the wings cocked high, push off with the hind legs on the downstroke, the wings come up again and
+// open at the top, then spread wide as a brake while the fore legs reach for the ground; heavy landing with the wings
+// flared, and back up. The height is in the frames; the ground travel between frames 2 and 5 is the engine's.
 const LAND_FEET = { fl: foot(54, -38), fr: foot(60, 38), rl: foot(-36, -38), rr: foot(-30, 38) };
 const JUMP = [
-  [{ ...body(0, -14, 0, -18), neck: N_.low, head: { pitch: 4 }, feet: { fl: foot(40, -34), fr: foot(46, 34), rl: foot(-38, -34), rr: foot(-32, 34) }, tail: { lift: 12, curl: 24 }, wings: wings(mixW(W_.high, W_.rest, 0.2)) }, 190],
-  [{ dz: 12, ...body(0, 0, 0, 12), neck: N_.prowl, head: { pitch: -4, open: 0.25 }, feet: { fl: foot(58, -30, 14, { tip: 30 }), fr: foot(64, 30, 20, { tip: 30 }), rl: foot(-66, -30, 0, { a: -18 }), rr: foot(-62, 30, 0, { a: -18 }) }, tail: { lift: -6, curl: 24 }, wings: wings(mixW(W_.high, W_.down, 0.5)), fx: [{ dust: [[-66, -30], [-62, 30]], size: 8, spread: 16 }] }, 70],
-  [{ dz: 30, ...body(0, 0, 0, 8), neck: N_.prowl, head: { pitch: 0, open: 0.25 }, feet: { fl: foot(62, -28, 38, { a: 30, tip: 40 }), fr: foot(68, 28, 42, { a: 30, tip: 40 }), rl: foot(-78, -28, 24, { a: -60, tip: 50 }), rr: foot(-74, 28, 28, { a: -60, tip: 50 }) }, tail: { lift: 8, curl: 18 }, wings: wings(W_.down), fx: [{ dust: [[-66, -30], [-62, 30]], size: 8, spread: 22, stage: 1 }] }, 70],
-  [{ dz: 38, ...body(0, 0, 0, 2), neck: N_.prowl, head: { pitch: 8 }, feet: { fl: foot(62, -26, 46, { a: 20, tip: 40 }), fr: foot(68, 26, 50, { a: 20, tip: 40 }), rl: foot(-52, -26, 42, { a: -30, tip: 40 }), rr: foot(-46, 26, 46, { a: -30, tip: 40 }) }, tail: { lift: 22, curl: 14 }, wings: wings(mixW(W_.spread, W_.down, 0.34)) }, 100],
-  [{ dz: 20, ...body(0, 6, 0, -6), neck: bump(N_.prowl, 4, 8), head: { pitch: 16, open: 0.2 }, feet: { fl: foot(76, -32, 10, { a: -10, tip: 8, spread: 1.3 }), fr: foot(82, 32, 14, { a: -10, tip: 8, spread: 1.3 }), rl: foot(-30, -30, 20, { a: -20, tip: 20 }), rr: foot(-24, 30, 24, { a: -20, tip: 20 }) }, tail: { lift: 30, curl: 12 }, wings: wings(mixW(W_.rest, W_.spread, 0.5)) }, 70],
-  [{ ...body(0, -8, 8, -20), neck: N_.low, head: { pitch: 14, open: 0.35 }, feet: LAND_FEET, tail: { lift: 10, curl: 30 }, wings: wings(mixW(W_.rest, W_.down, 0.45)), fx: [{ dust: [[54, -38], [60, 38], [-36, -38], [-30, 38]], size: 10, spread: 20 }] }, 120],
-  [{ ...body(0, -4, 3, -8), neck: mixN(N_.low, N_.regal, 0.55), head: { pitch: 10 }, feet: { fl: foot(44, -33), fr: foot(50, 33), rl: foot(-40, -34), rr: foot(-34, 34) }, wings: wings(mixW(W_.rest, W_.high, 0.2)), fx: [{ dust: [[54, -38], [60, 38], [-36, -38], [-30, 38]], size: 9, spread: 26, stage: 1 }] }, 220],
+  [{ ...body(2, -16, 0, -20), neck: bump(N_.low, -6, 6), head: { pitch: 0 }, feet: { fl: foot(40, -34), fr: foot(46, 34), rl: foot(-40, -34, 0, { a: -48 }), rr: foot(-34, 34, 0, { a: -48 }) }, tail: { lift: 14, curl: 24, wave: 6, wph: 1 }, wings: wings(W_.high) }, 190],
+  [{ dz: 14, ...body(-2, 2, 0, 14), neck: N_.prowl, head: { pitch: -6, open: 0.3 }, feet: { fl: foot(58, -30, 16, { a: 40, tip: 30 }), fr: foot(64, 30, 22, { a: 40, tip: 30 }), rl: foot(-70, -30, 0, { a: -8, tip: -10 }), rr: foot(-66, 30, 0, { a: -8, tip: -10 }) }, tail: { lift: -8, curl: 24, wave: 8, wph: 0 }, wings: wings(mixW(W_.flare, W_.down, 0.55)), fx: [{ dust: [[-70, -30], [-66, 30]], size: 8, spread: 16 }] }, 70],
+  [{ dz: 32, ...body(0, 0, 0, 8), neck: N_.prowl, head: { pitch: 0, open: 0.25 }, feet: { fl: foot(62, -28, 38, { a: 34, tip: 40 }), fr: foot(68, 28, 42, { a: 34, tip: 40 }), rl: foot(-80, -28, 22, { a: -64, tip: 50 }), rr: foot(-76, 28, 26, { a: -64, tip: 50 }) }, tail: { lift: 2, curl: 18, wave: 8, wph: 1.2 }, wings: wings(mixW(W_.down, W_.spread, 0.35)), fx: [{ dust: [[-70, -30], [-66, 30]], size: 8, spread: 22, stage: 1 }] }, 70],
+  [{ dz: 35, ...body(0, 0, 0, 3), neck: bump(N_.prowl, 0, 3), head: { pitch: 6 }, feet: { fl: foot(60, -26, 48, { a: 30, tip: 44 }), fr: foot(66, 26, 52, { a: 30, tip: 44 }), rl: foot(-54, -26, 42, { a: -30, tip: 40 }), rr: foot(-48, 26, 46, { a: -30, tip: 40 }) }, tail: { lift: 20, curl: 14, wave: 6, wph: 2.4 }, wings: wings(mixW(W_.spread, W_.down, 0.3)) }, 100],
+  [{ dz: 22, ...body(0, 6, 0, -6), neck: bump(N_.prowl, 4, 6), head: { pitch: 14, open: 0.2 }, feet: { fl: foot(76, -32, 10, { a: -14, tip: 6, spread: 1.3 }), fr: foot(82, 32, 14, { a: -14, tip: 6, spread: 1.3 }), rl: foot(-30, -30, 18, { a: -20, tip: 20 }), rr: foot(-24, 30, 22, { a: -20, tip: 20 }) }, tail: { lift: 30, curl: 12, wave: 4, wph: 3.4 }, wings: wings(mixW(W_.spread, W_.cloak, 0.3)) }, 70],
+  [{ ...body(0, -10, 8, -22), neck: bump(N_.low, 0, -4), head: { pitch: 16, open: 0.35 }, feet: LAND_FEET, tail: { lift: 16, curl: 30, wave: 8, wph: 4.4 }, wings: wings(mixW(W_.flare, W_.cloak, 0.4)), fx: [{ dust: [[54, -38], [60, 38], [-36, -38], [-30, 38]], size: 10, spread: 20 }] }, 120],
+  [{ ...body(0, -4, 3, -8), neck: mixN(N_.low, N_.regal, 0.55), head: { pitch: 8 }, feet: { fl: foot(44, -33), fr: foot(50, 33), rl: foot(-40, -34), rr: foot(-34, 34) }, tail: { lift: 2, curl: 34, wave: 4, wph: 5.6 }, wings: wings(mixW(W_.rest, W_.high, 0.3)), fx: [{ dust: [[54, -38], [60, 38], [-36, -38], [-30, 38]], size: 9, spread: 26, stage: 1 }] }, 220],
 ];
 
-// Claw: rears up with the near fore leg high, then slams it into the ground far in front.
-const CLAW_A = [70, 38, 104], CLAW_M = [150, 40, 92], CLAW_B = [128, 26, 2], CLAW_WINGS = mixW(W_.high, W_.rest, 0.45);
+// Claw: shifts its weight onto the hind legs and rears with the near fore paw cocked high, wings raised for balance and
+// the tail as a counterweight; then throws itself forward, the wings beat down and the paw slams into the ground far in
+// front (the hit lands as frame 4 starts), the head stays up to watch it; a small rebound and it pulls the paw back.
+const CLAW_A = [66, 40, 108], CLAW_M = [152, 40, 96], CLAW_B = [128, 26, 2];
 const ATTACK = [
-  [{ ...body(-2, -4, -2, 12), neck: mixN(N_.regal, N_.recoil, 0.6), head: { pitch: -2, open: 0.3 }, feet: { ...STAND, fl: foot(30, -32), fr: foot(66, 34, 44, { a: 36, tip: -36, spread: 1.4 }) }, tail: { lift: 8, curl: 30, sway: 8, ph: 1 }, wings: wings(mixW(W_.rest, W_.cloak, 0.7)) }, 190],
-  [{ ...body(-4, -6, -4, 18), neck: N_.recoil, head: { pitch: -10, open: 0.55 }, feet: { ...STAND, fl: foot(26, -32), fr: foot(58, 36, 72, { a: 66, tip: -60, spread: 1.5 }) }, tail: { lift: 10, curl: 34, sway: 10, ph: 1.6 }, wings: wings(W_.cloak) }, 130],
-  [{ ...body(6, -2, 18, 2), neck: mixN(N_.regal, N_.prowl, 0.7), head: { pitch: 6, open: 0.7 }, feet: { ...STAND, fl: foot(32, -32), fr: foot(100, 30, 34, { a: 22, tip: 10, spread: 1.4 }) }, tail: { sway: 16, ph: 3, curl: 24 }, wings: wings(CLAW_WINGS), fx: [{ claws: [CLAW_A, CLAW_B, CLAW_M, 11] }] }, 60],
-  [{ ...body(14, -4, 30, -14), neck: N_.low, head: { pitch: 10, open: 0.8 }, feet: { ...STAND, fl: foot(38, -34), fr: foot(112, 26, 0, { a: -24, spread: 1.3 }), rr: foot(-30, 32) }, tail: { sway: 18, ph: 4, curl: 16, lift: 6 }, wings: wings(CLAW_WINGS), fx: [{ claws: [mix(CLAW_A, CLAW_B, 0.5), CLAW_B, mix(CLAW_M, CLAW_B, 0.5), 11] }, { dust: [[122, 26]], size: 11, spread: 22 }] }, 130],
-  [{ ...body(13, -4, 28, -13), neck: N_.low, head: { pitch: 8, open: 0.5 }, feet: { ...STAND, fl: foot(38, -34), fr: foot(112, 26, 0, { a: -24, spread: 1.3 }), rr: foot(-30, 32) }, tail: { sway: 14, ph: 4.6, curl: 20, lift: 4 }, wings: wings(mixW(CLAW_WINGS, W_.rest, 0.5)), fx: [{ dust: [[122, 26]], size: 9, spread: 30, stage: 1 }] }, 110],
-  [{ ...body(5, -2, 10, -6), neck: mixN(N_.low, N_.regal, 0.6), head: { pitch: 8, open: 0.1 }, feet: { ...STAND, fr: foot(72, 30, 8, { tip: 20 }) }, tail: { sway: 8, ph: 5.2 }, wings: wings(mixW(W_.rest, W_.high, 0.12)) }, 200],
+  [{ ...body(-4, -5, -6, 14), bend: [0, 2], neck: mixN(N_.regal, N_.recoil, 0.5), head: { pitch: -2, open: 0.25 }, feet: { ...STAND, fl: foot(30, -32), fr: foot(60, 34, 40, { a: 46, tip: -30, spread: 1.3 }) }, tail: { lift: 10, curl: 32, sway: 6, ph: 1, wave: 5, wph: 0.5 }, wings: wings(mixW(W_.rest, W_.flare, 0.5), mixW(W_.rest, W_.flare, 0.7)) }, 190],
+  [{ ...body(-6, -7, -9, 21), bend: [0, 3], neck: N_.recoil, head: { pitch: -12, open: 0.6 }, feet: { ...STAND, fl: foot(28, -32), fr: foot(52, 36, 74, { a: 74, tip: -60, spread: 1.5 }) }, tail: { lift: 16, curl: 34, sway: 8, ph: 1.6, wave: 6, wph: 1.5 }, wings: wings(W_.flare) }, 130],
+  [{ ...body(4, -3, 16, 3), bend: [-2, 1], neck: mixN(N_.regal, N_.prowl, 0.7), head: { pitch: 4, open: 0.75 }, feet: { ...STAND, fl: foot(32, -32), fr: foot(102, 30, 36, { a: 22, tip: 10, spread: 1.4 }) }, tail: { lift: 8, sway: 14, ph: 2.6, curl: 26, wave: 6, wph: 2.6 }, wings: wings(mixW(W_.flare, W_.down, 0.5)), fx: [{ claws: [CLAW_A, CLAW_B, CLAW_M, 11] }] }, 60],
+  [{ ...body(12, -6, 26, -14), bend: [-3, 0], neck: bump(N_.prowl, 4, -10), head: { pitch: 18, open: 0.85 }, feet: { ...STAND, fl: foot(38, -34), fr: foot(114, 26, 0, { a: -24, spread: 1.3 }), rr: foot(-30, 32) }, tail: { lift: 15, sway: 16, ph: 3.6, curl: 30, wave: 8, wph: 3.6 }, wings: wings(mixW(W_.spread, W_.down, 0.4)), fx: [{ claws: [mix(CLAW_A, CLAW_B, 0.5), CLAW_B, mix(CLAW_M, CLAW_B, 0.5), 11] }, { dust: [[122, 26]], size: 11, spread: 22 }] }, 130],
+  [{ ...body(11, -5, 23, -10), bend: [-2, 0], neck: bump(N_.prowl, 3, -7), head: { pitch: 15, open: 0.5 }, feet: { ...STAND, fl: foot(38, -34), fr: foot(114, 26, 0, { a: -24, spread: 1.3 }), rr: foot(-30, 32) }, tail: { lift: 10, sway: 12, ph: 4.4, curl: 30, wave: 6, wph: 4.6 }, wings: wings(mixW(W_.rest, W_.spread, 0.45)), fx: [{ dust: [[122, 26]], size: 9, spread: 30, stage: 1 }] }, 110],
+  [{ ...body(4, -2, 9, -5), neck: mixN(N_.prowl, N_.regal, 0.6), head: { pitch: 9, open: 0.1 }, feet: { ...STAND, fr: foot(74, 30, 9, { a: 30, tip: 24 }), rr: foot(-34, 32) }, tail: { lift: 4, sway: 8, ph: 5.2, curl: 32, wave: 3, wph: 5.6 }, wings: wings(mixW(W_.rest, W_.high, 0.15)) }, 200],
 ];
 
-// Bite: pulls the neck back like a snake, then shoots the open jaws to the ground in front and snaps them shut.
+// Bite: pulls the neck back into an S like a snake and opens wide, weight on the hind legs; then the whole body lunges,
+// the neck shoots out low and the jaws snap shut on the ground in front (frame 4), a tug with a twist, and back.
 const BITE_FEET = { fl: foot(46, -36), fr: foot(52, 36), rl: foot(-40, -34), rr: foot(-34, 34) };
 const BITE = [
-  [{ ...body(-3, -2, -5, 4), neck: N_.recoil, head: { pitch: -8, open: 0.3 }, wings: wings(mixW(W_.rest, W_.cloak, 0.5)), tail: { sway: 8, ph: 1 } }, 180],
-  [{ ...body(-5, -3, -8, 7), neck: bump(N_.recoil, -6, 8), head: { pitch: -16, open: 0.85 }, feet: BITE_FEET, wings: wings(W_.cloak), tail: { sway: 10, ph: 1.6 } }, 140],
-  [{ ...body(4, -3, 10, -8), neck: mixN(N_.strike, N_.regal, 0.28), head: { pitch: 8, open: 1 }, feet: BITE_FEET, wings: wings(mixW(W_.cloak, W_.rest, 0.5)), tail: { sway: 16, ph: 3 }, fx: [{ streak: 26 }] }, 60],
-  [{ ...body(8, -5, 16, -15), neck: N_.strike, head: { pitch: 16, open: 0 }, feet: BITE_FEET, wings: wings(mixW(W_.rest, W_.down, 0.25)), tail: { sway: 18, ph: 4, lift: 6 }, fx: [{ spark: 13 }] }, 120],
-  [{ ...body(6, -4, 10, -11), neck: N_.tug, head: { pitch: 8, open: 0.12, roll: 8 }, feet: BITE_FEET, wings: wings(W_.rest), tail: { sway: 14, ph: 4.8 } }, 140],
-  [{ ...body(2, -1, 3, -4), neck: mixN(N_.prowl, N_.regal, 0.6), head: { pitch: 8 }, wings: wings(mixW(W_.rest, W_.high, 0.08)), tail: { sway: 8, ph: 5.4 } }, 200],
+  [{ ...body(-4, -2, -6, 6), neck: N_.recoil, head: { pitch: -8, open: 0.35 }, feet: BITE_FEET, wings: wings(mixW(W_.rest, W_.cloak, 0.5)), tail: { sway: 8, ph: 1, lift: 6, curl: 34, wave: 4, wph: 0.6 } }, 180],
+  [{ ...body(-6, -3, -10, 9), neck: bump(N_.recoil, -8, 8), head: { pitch: -18, open: 0.95 }, feet: BITE_FEET, wings: wings(W_.cloak), tail: { sway: 10, ph: 1.6, lift: 12, curl: 34, wave: 6, wph: 1.4 } }, 140],
+  [{ ...body(6, -3, 12, -6), neck: mixN(N_.strike, N_.regal, 0.3), head: { pitch: 6, open: 1 }, feet: BITE_FEET, wings: wings(mixW(W_.cloak, W_.fold, 0.45)), tail: { sway: 14, ph: 2.8, lift: 4, curl: 26, wave: 6, wph: 2.4 }, fx: [{ streak: 26 }] }, 60],
+  [{ ...body(9, -5, 17, -14), neck: N_.strike, head: { pitch: 15, open: 0 }, feet: BITE_FEET, wings: wings(mixW(W_.rest, W_.fold, 0.35)), tail: { sway: 16, ph: 3.8, lift: 16, curl: 20, wave: 8, wph: 3.4 }, fx: [{ spark: 13 }] }, 120],
+  [{ ...body(6, -4, 10, -10), bend: [2, -4], neck: bump(N_.tug, 0, 0, -6), head: { pitch: 8, open: 0.1, roll: 12, yaw: -6 }, feet: BITE_FEET, wings: wings(mixW(W_.rest, W_.fold, 0.15)), tail: { sway: 14, ph: 4.8, lift: 8, curl: 28, wave: 5, wph: 4.4 } }, 140],
+  [{ ...body(2, -1, 3, -4), neck: mixN(N_.prowl, N_.regal, 0.6), head: { pitch: 8 }, wings: wings(mixW(W_.rest, W_.high, 0.1)), tail: { sway: 8, ph: 5.6, lift: 2, curl: 36, wave: 3, wph: 5.4 } }, 200],
 ];
 
-// Fire: breathes in with the throat lighting up, rears, then pours fire on the ground in front. Frames 5-7 loop while it lasts.
+// Fire: breathes in (the chest swells and the belly plates light up from the chest to the jaw) as it rears with the
+// wings opening, then thrusts the neck forward and pours fire on the ground in front. Frames 5-7 loop while it burns:
+// the head sweeps a little and the wings hold it steady with small beats. The stream cuts off, smoke, and it settles.
 const FIRE_FEET = { fl: foot(40, -36), fr: foot(46, 36), rl: foot(-44, -34), rr: foot(-38, 34) };
-const firePose = (x, cz, ph) => ({ ...body(x * 0.5, -3, x, cz), neck: bump(N_.breath, Math.sin(ph) * 1.5, Math.cos(ph) * 1.2), head: { pitch: 30 + Math.sin(ph) * 1.2, open: 0.9, glow: 1 }, feet: FIRE_FEET, wings: wings(mixW(W_.spread, W_.cloak, 0.2 + Math.sin(ph) * 0.1)), tail: { sway: 14, ph: ph + 2, lift: 4 } });
+const firePose = (x, cz, ph) => ({ ...body(x * 0.5, -3, x, cz), bend: [0, Math.sin(ph) * 1.5], neck: bump(N_.breath, Math.sin(ph) * 1.5, Math.cos(ph) * 1.2, Math.sin(ph) * 3), head: { pitch: 30 + Math.sin(ph) * 1.2, yaw: Math.sin(ph) * 4, open: 0.9, glow: 1 }, feet: FIRE_FEET,
+  wings: wings(mixW(W_.spread, W_.flare, 0.3 + Math.sin(ph) * 0.12)), tail: { sway: 14, ph: ph + 2, lift: 6, curl: 24, wave: 4, wph: ph } });
 const FIRE = [
-  [{ ...body(-2, -1, -2, 8), breath: 0.8, neck: mixN(N_.regal, N_.inhale, 0.6), head: { pitch: -14, open: 0.1, glow: 0.45 }, wings: wings(mixW(W_.rest, W_.cloak, 0.6)), tail: { sway: 8, ph: 1 }, fx: [{ smoke: 0.7, ph: 1 }] }, 220],
-  [{ ...body(-4, -2, -5, 15), breath: 1.6, neck: N_.inhale, head: { pitch: -28, open: 0.45, glow: 0.9 }, feet: FIRE_FEET, wings: wings(W_.cloak), tail: { sway: 10, ph: 1.6 }, fx: [{ smoke: 1, ph: 2 }] }, 240],
-  [{ ...body(3, -3, 6, 2), neck: mixN(N_.breath, N_.inhale, 0.3), head: { pitch: 12, open: 1, glow: 1 }, feet: FIRE_FEET, wings: wings(mixW(W_.cloak, W_.spread, 0.6)), tail: { sway: 14, ph: 2.6 }, fx: [{ fire: { len: 0.22, ph: 0 } }] }, 70],
+  [{ ...body(-2, -1, -2, 8), breath: 0.8, neck: mixN(N_.regal, N_.inhale, 0.55), head: { pitch: -12, open: 0.1, glow: 0.45 }, wings: wings(mixW(W_.rest, W_.flare, 0.4)), tail: { sway: 8, ph: 1, lift: 4, curl: 36, wave: 4, wph: 0.6 }, fx: [{ smoke: 0.7, ph: 1 }] }, 220],
+  [{ ...body(-4, -2, -6, 16), breath: 1.7, neck: N_.inhale, head: { pitch: -28, open: 0.45, glow: 0.9 }, feet: FIRE_FEET, wings: wings(W_.flare), tail: { sway: 10, ph: 1.6, lift: 10, curl: 34, wave: 6, wph: 1.4 }, fx: [{ smoke: 1, ph: 2 }] }, 240],
+  [{ ...body(3, -3, 7, 2), neck: mixN(N_.breath, N_.inhale, 0.3), head: { pitch: 10, open: 1, glow: 1 }, feet: FIRE_FEET, wings: wings(mixW(W_.flare, W_.spread, 0.6)), tail: { sway: 14, ph: 2.6, lift: 6, curl: 28, wave: 6, wph: 2.4 }, fx: [{ fire: { len: 0.22, ph: 0 } }] }, 70],
   [{ ...firePose(5, -3, 0), fx: [{ fire: { len: 0.62, ph: 1 } }] }, 80],
-  [{ ...firePose(6, -5, 0.8), fx: [{ fire: { len: 1, ph: 0 } }] }, 90],
-  [{ ...firePose(6, -5, 2.9), fx: [{ fire: { len: 1, ph: 1 } }] }, 90],
-  [{ ...firePose(6, -5, 5), fx: [{ fire: { len: 1, ph: 2 } }] }, 90],
-  [{ ...firePose(4, -3, 6), head: { pitch: 24, open: 0.45, glow: 0.4 }, fx: [{ fire: { len: 1, ph: 1, gap: 0.55 } }, { smoke: 1, ph: 3 }] }, 100],
-  [{ ...body(2, -1, 4, -2), neck: mixN(N_.breath, N_.regal, 0.6), head: { pitch: 12, open: 0.1 }, wings: wings(mixW(W_.spread, W_.rest, 0.7)), tail: { sway: 8, ph: 5 }, fx: [{ smoke: 1, ph: 1 }] }, 190],
+  [{ ...firePose(6, -5, 0.6), fx: [{ fire: { len: 1, ph: 0 } }] }, 90],
+  [{ ...firePose(6, -5, 0.6 + TAU / 3), fx: [{ fire: { len: 1, ph: 1 } }] }, 90],
+  [{ ...firePose(6, -5, 0.6 + 2 * TAU / 3), fx: [{ fire: { len: 1, ph: 2 } }] }, 90],
+  [{ ...firePose(4, -3, 0.6), head: { pitch: 22, open: 0.45, glow: 0.4 }, fx: [{ fire: { len: 0.94, ph: 1, gap: 0.55 } }, { smoke: 1, ph: 3 }] }, 100],
+  [{ ...body(2, -1, 4, -2), neck: mixN(N_.breath, N_.regal, 0.6), head: { pitch: 12, open: 0.1 }, wings: wings(mixW(W_.spread, W_.rest, 0.7)), tail: { sway: 8, ph: 5, lift: 2, curl: 36, wave: 3, wph: 5 }, fx: [{ smoke: 1, ph: 1 }] }, 190],
 ];
 
-// Death: hit flash, roars at the sky, staggers, the fore legs give way, the rump follows, chin on the ground and wings spread out.
+// Death: hit flash, rears and roars at the sky with the wings thrown open, staggers as the fore legs give way, the chest
+// hits the ground with the head still up, then the rump; the head drops last and bounces, the wings fall open onto the
+// ground and the tail curls in. The last frame is held.
 const DEAD_FEET = { fl: foot(54, -46), fr: foot(60, 46), rl: foot(-18, -46), rr: foot(-12, 46) };
-const dead = { ...body(0, -28, 0, -32), neck: N_.ground, feet: DEAD_FEET, wings: wings(W_.droop) };
+const dead = { ...body(0, -28, 0, -32), neck: N_.ground, feet: DEAD_FEET };
 const DEATH = [
   [{ flash: true, ...body(-2, 1, -3, 4), neck: bump(N_.regal, -4, 5), head: { pitch: -4, open: 0.5 }, wings: wings(mixW(W_.rest, W_.high, 0.3)) }, 90],
-  [{ ...body(-4, -1, -6, 12), neck: N_.roar, head: { pitch: -36, open: 1 }, feet: { ...STAND, fl: foot(30, -34), fr: foot(36, 34) }, wings: wings(W_.spread), tail: { sway: 14, ph: 1, lift: 10 } }, 200],
-  [{ ...body(0, -6, 2, -4), neck: mixN(N_.roar, N_.fall, 0.55), head: { pitch: 0, open: 0.65 }, feet: { ...STAND, fl: foot(44, -38), fr: foot(50, 40) }, wings: wings(mixW(W_.spread, W_.droop, 0.4)), tail: { sway: 10, ph: 2 } }, 170],
-  [{ ...body(0, -12, 2, -22), neck: N_.fall, head: { pitch: 16, open: 0.45 }, feet: { ...DEAD_FEET, rl: foot(-30, -40), rr: foot(-24, 40) }, wings: wings(mixW(W_.spread, W_.droop, 0.72)), tail: { sway: 6, ph: 3 }, fx: [{ dust: [[54, -46], [60, 46]], size: 8, spread: 18 }] }, 150],
-  [{ ...body(0, -24, 0, -30), neck: mixN(N_.fall, N_.ground, 0.6), head: { pitch: 12, open: 0.3, shut: true }, feet: DEAD_FEET, wings: wings(mixW(W_.spread, W_.droop, 0.94)), tail: { sway: 2, ph: 3 }, fx: [{ dust: [[-18, -46], [-12, 46], [70, 0]], size: 9, spread: 26 }] }, 150],
-  [{ ...dead, head: { pitch: 6, open: 0.25, shut: true }, tail: { curl: 30 }, fx: [{ dust: [[70, 0], [-30, -60], [-30, 60], [20, -90], [20, 90]], size: 9, spread: 32, stage: 1 }] }, 170],
-  [{ ...dead, hip: [-44, 27], head: { pitch: 6, open: 0.2, shut: true }, tail: { curl: 30 } }, 900],
+  [{ ...body(-4, -1, -7, 13), neck: N_.roar, head: { pitch: -38, open: 1 }, feet: { ...STAND, fl: foot(30, -34), fr: foot(36, 34) }, wings: wings(W_.flare), tail: { sway: 14, ph: 1, lift: 12, wave: 6, wph: 1 } }, 200],
+  [{ ...body(0, -5, 4, -6), bend: [2, -5], neck: bump(mixN(N_.roar, N_.fall, 0.5), 0, 0, 8), head: { pitch: 2, open: 0.65, roll: -8 }, feet: { ...STAND, fl: foot(46, -40, 0, { a: 20 }), fr: foot(50, 40) }, wings: wings(mixW(W_.flare, W_.droop, 0.45), mixW(W_.flare, W_.droop, 0.3)), tail: { sway: 12, ph: 2, lift: 6, wave: 6, wph: 2 } }, 170],
+  [{ ...body(0, -12, 2, -24), bend: [2, -6], neck: bump(N_.fall, 0, 12, 6), head: { pitch: 4, open: 0.5, roll: -6 }, feet: { ...DEAD_FEET, rl: foot(-30, -40), rr: foot(-24, 40) }, wings: wings(mixW(W_.droop, W_.dead, 0.3), mixW(W_.flare, W_.droop, 0.7)), tail: { sway: 8, ph: 3, lift: 4, wave: 6, wph: 3 }, fx: [{ dust: [[54, -46], [60, 46]], size: 8, spread: 18 }] }, 150],
+  [{ ...body(0, -25, 0, -31), bend: [1, -3], neck: mixN(N_.fall, N_.ground, 0.4), head: { pitch: 14, open: 0.35, shut: true }, feet: DEAD_FEET, wings: wings(mixW(W_.droop, W_.dead, 0.75), mixW(W_.droop, W_.dead, 0.5)), tail: { sway: 4, ph: 3.6, curl: 14, wave: 4, wph: 3.6 }, fx: [{ dust: [[-18, -46], [-12, 46], [70, 0]], size: 9, spread: 26 }] }, 150],
+  [{ ...dead, neck: bump(N_.ground, 0, 3), head: { pitch: 2, open: 0.3, shut: true }, wings: wings(W_.dead, mixW(W_.droop, W_.dead, 0.85)), tail: { curl: 26, wave: 2, wph: 4 }, fx: [{ dust: [[80, 0], [-30, -60], [-30, 60], [20, -90], [20, 90]], size: 9, spread: 32, stage: 1 }] }, 170],
+  [{ ...dead, hip: [-44, 27], head: { pitch: 6, open: 0.2, shut: true }, wings: wings(W_.dead), tail: { curl: 32 } }, 900],
 ];
+
+// PREVIEW=<folder>: write <anim>_<dir>_<n>.png (fx over the body) there instead of src/*.txt, to look at poses quickly
+function preview(folder, name, frames) {
+  const png = require('../../tools/png'), pal = {};
+  for (const line of require('fs').readFileSync(require('path').join(DIR, 'src', 'palette.txt'), 'utf8').split('\n')) {
+    const [k, v] = line.trim().split('=');
+    if (v) pal[k] = [0, 2, 4, 6].map(i => i < v.length ? parseInt(v.slice(i, i + 2), 16) : 255);
+  }
+  frames.forEach((f, n) => {
+    const img = png.blank(W, H);
+    for (const c of [f.canvas, ...Object.values(f.layers || {})]) for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const k = c.px[y][x];
+      if (k === '.') continue;
+      const p = pal[k], o = (y * W + x) * 4, a = p[3] / 255;
+      for (let m = 0; m < 3; m++) img.data[o + m] = Math.round(img.data[o + m] * (1 - a) + p[m] * a);
+      img.data[o + 3] = Math.max(img.data[o + 3], p[3]);
+    }
+    png.write(require('path').join(folder, `${name}_${n + 1}.png`), img);
+  });
+}
 
 const ANIMS = { idle: IDLE, sleep: SLEEP, move: MOVE, jump: JUMP, attack: ATTACK, bite: BITE, fire: FIRE, death: DEATH };
 const only = process.argv.slice(2);
 for (const dir of Object.keys(DIRS)) for (const [anim, frames] of Object.entries(ANIMS)) {
   const name = `${anim}_${dir.toLowerCase()}`;
   if (only.length && !only.includes(name) && !only.includes(anim) && !only.includes(dir)) continue;
-  writeAnim(DIR, name, frames.map(([p, ms]) => renderFrame(dir, p, ms)));
+  const out = frames.map(([p, ms]) => renderFrame(dir, p, ms));
+  if (process.env.PREVIEW) preview(process.env.PREVIEW, name, out);
+  else writeAnim(DIR, name, out);
 }
 console.log(`ok, used x ${BOX[0] - OX}..${BOX[1] - OX}, y ${BOX[2] - GY}..${BOX[3] - GY}`);

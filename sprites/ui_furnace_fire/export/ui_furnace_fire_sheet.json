@@ -1,0 +1,105 @@
+{ "frames": [
+   {
+    "filename": "ui_furnace_fire 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_furnace_fire 1.aseprite",
+    "frame": { "x": 70, "y": 0, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_furnace_fire 2.aseprite",
+    "frame": { "x": 140, "y": 0, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_furnace_fire 3.aseprite",
+    "frame": { "x": 210, "y": 0, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 200
+   },
+   {
+    "filename": "ui_furnace_fire 4.aseprite",
+    "frame": { "x": 0, "y": 84, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_fire 5.aseprite",
+    "frame": { "x": 70, "y": 84, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_fire 6.aseprite",
+    "frame": { "x": 140, "y": 84, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_fire 7.aseprite",
+    "frame": { "x": 210, "y": 84, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_fire 8.aseprite",
+    "frame": { "x": 280, "y": 84, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 110
+   },
+   {
+    "filename": "ui_furnace_fire 9.aseprite",
+    "frame": { "x": 350, "y": 84, "w": 70, "h": 84 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 70, "h": 84 },
+    "sourceSize": { "w": 70, "h": 84 },
+    "duration": 110
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.x-dev",
+  "image": "ui_furnace_fire_sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 420, "h": 168 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "embers", "from": 0, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "lit", "from": 4, "to": 9, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}

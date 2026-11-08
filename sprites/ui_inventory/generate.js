@@ -906,7 +906,7 @@ const one = img => [{ img, ms: 100 }];
 const each = (names, fn) => Object.fromEntries(names.map(n => [n, one(fn(n))]));
 
 // the HUD generator (sprites/ui_hud) requires this file for its parts, so only write when run directly
-module.exports = { C, Img, box, rounded, bevel, stamp, text, textR, textW, slot, cursor, socket, bar, panel, ICONS, writeSprite, one };
+module.exports = { C, Img, box, rounded, bevel, stamp, text, textR, textW, slot, smallSlot, cursor, socket, bar, panel, button, closeButton, scroll, ICONS, writeSprite, one };
 if (require.main === module) {
   writeSprite('ui_inventory', Object.fromEntries(['craft', 'craft_search', 'craft_recipe', 'craft_amount', 'info', 'obtain', 'uses'].map(v => [v, [0, 1].map(f => {
     const { main, ...layers } = screen(f, v);
