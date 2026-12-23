@@ -10,7 +10,8 @@ Report (Get-Command node -ErrorAction SilentlyContinue) 'Node.js' 'install Node.
 . "$PSScriptRoot\find-aseprite.ps1"
 Report $aseprite "Aseprite $aseprite" 'install Aseprite (Steam, aseprite.org or from source) or set $env:ASEPRITE to aseprite.exe'
 foreach ($s in 'pixel-art-sprites', 'game-assets') {
-  Report (Test-Path "$env:USERPROFILE\.claude\skills\$s\SKILL.md") "skill $s" 'run .\install.ps1'
+  if (Test-Path "$env:USERPROFILE\.claude\skills\$s\SKILL.md") { "OK        skill $s (optional)" }
+  else { "OPTIONAL  skill $s not installed -> .\install.ps1" }
 }
 
 # A real build of the example sprite, into a temp file so the repo stays untouched.

@@ -1,9 +1,12 @@
 # Claude for PixelArt Design
 
 Pixel art sprites are written as text grids and built into Aseprite files and game-ready exports.
-Follow the `pixel-art-sprites` skill (installed by `install.ps1`) for art rules: readable silhouette first,
+Art rules: readable silhouette first,
 small locked palette with hue-shifted ramps, dark non-black outline, one consistent light source (top-left),
 few strong frames, integer scaling only.
+
+The `pixel-art-sprites` and `game-assets` skills and the `aseprite` MCP were uninstalled on 2026-12-23. Do not use them,
+and do not run `install.ps1` (it reinstalls them) unless the user asks. The Aseprite program itself is still used by the build.
 
 ## Layout
 
@@ -34,7 +37,6 @@ tools/pixgen.js          helpers for generate.js: char canvas, lines, ellipses, 
   `aseprite -b sprites/<name>/<name>.aseprite --scale 6 --sheet-type rows --split-tags --sheet <tmp>.png` and read the PNG.
 - `aseprite.exe` is a GUI app: from PowerShell call it with `Start-Process ... -Wait` (plain `&` does not wait).
 
-## Live drawing (optional)
+## Live drawing
 
-If the `aseprite` MCP is connected (`inspect_sprite` answers), you can sketch in the user's open Aseprite with
-`create_sprite`, `draw_pixels`, `preview_sprite`. It cannot save: anything worth keeping goes into `src/*.txt`.
+Not available: the `aseprite` MCP is uninstalled. Draw in `src/*.txt` (or `generate.js`) and build.
